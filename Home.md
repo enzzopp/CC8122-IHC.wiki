@@ -8,17 +8,17 @@ Clique em cada entrega para acessar os detalhes.
 
 ## 📑 Entregas
 
-* [Entrega 1 - Conhecendo o Problema](./Conhecendo-o-Problema)  
-* [Entrega 2 - Análise de Concorrência](./Entrega-2-Levantamento-de-Requisitos)  
-* [Entrega 3 - Análise de Usuários](./Entrega-3-Analise-de-Usuarios)  
-* [Entrega 4 - Cenário Análise Problema](./Entrega-4-Prototipo-Inicial)  
-* [Entrega 5 - Arquitetura do Sistema](./Entrega-5-Arquitetura-do-Sistema)  
-* [Entrega 6 - Design da Interface](./Entrega-6-Design-da-Interface)  
-* [Entrega 7 - Implementação Parcial](./Entrega-7-Implementacao-Parcial)  
-* [Entrega 8 - Testes de Usabilidade](./Entrega-8-Testes-de-Usabilidade)  
-* [Entrega 9 - Refino do Sistema](./Entrega-9-Refino-do-Sistema)  
-* [Entrega 10 - Testes Finais](./Entrega-10-Testes-Finais)  
-* [Entrega 11 - Conclusões e Resultados](./Entrega-11-Conclusoes-e-Resultados)  
+- [x] [Entrega 1 - Conhecendo o Problema](./Conhecendo-o-Problema)  
+- [x] [Entrega 2 - Análise de Concorrência](./Entrega-2-Levantamento-de-Requisitos)  
+- [ ] [Entrega 3 - Análise de Usuários](./Entrega-3-Analise-de-Usuarios)  
+- [ ] [Entrega 4 - Cenário Análise Problema](./Entrega-4-Prototipo-Inicial)  
+- [ ] [Entrega 5 - Arquitetura do Sistema](./Entrega-5-Arquitetura-do-Sistema)  
+- [ ] [Entrega 6 - Design da Interface](./Entrega-6-Design-da-Interface)  
+- [ ] [Entrega 7 - Implementação Parcial](./Entrega-7-Implementacao-Parcial)  
+- [ ] [Entrega 8 - Testes de Usabilidade](./Entrega-8-Testes-de-Usabilidade)  
+- [ ] [Entrega 9 - Refino do Sistema](./Entrega-9-Refino-do-Sistema)  
+- [ ] [Entrega 10 - Testes Finais](./Entrega-10-Testes-Finais)  
+- [ ] [Entrega 11 - Conclusões e Resultados](./Entrega-11-Conclusoes-e-Resultados)  
 
 ---
 
