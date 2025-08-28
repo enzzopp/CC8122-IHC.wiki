@@ -26,14 +26,14 @@ Investigar e validar, junto a especialistas da saúde, técnicas de **Inteligên
 ---
 
 ## 🛠️ 1.6 Produto Final
-Um **sistema de apoio à decisão médica** baseado em rede neural convolucional (VGG16) e técnicas de XAI (Grad-CAM, SHAP e LIME), com interface web responsiva para profissionais da saúde.  
+Um **sistema de apoio à decisão médica** baseado em rede neural convolucional (VGG16) e técnicas de XAI (Grad-CAM, SHAP e LIME), com interface web responsiva para profissionais da saúde.
 
 ---
 
 ## 👨‍⚕️ 1.7 Usuário Final
 - Médicos  
 - Radiologistas  
-- Profissionais de saúde em diagnóstico clínico  
+- Profissionais de saúde em diagnóstico clínico por imagem
 
 ---
 
@@ -45,7 +45,7 @@ Um **sistema de apoio à decisão médica** baseado em rede neural convolucional
 ---
 
 ## ⚙️ 1.9 Funcionalidades da Ferramenta
-- Upload de radiografias de tórax  
+- Upload de radiografia de tórax  
 - Classificação **Normal** ou **Pneumonia**  
 - Exibição de explicações visuais (Grad-CAM, SHAP ou LIME)  
 - Interface simples, responsiva e acessível  
@@ -56,14 +56,13 @@ Um **sistema de apoio à decisão médica** baseado em rede neural convolucional
 - **Python** (TensorFlow/Keras, NumPy, OpenCV, Matplotlib)  
 - **Redes Neurais Convolucionais (VGG16, Transfer Learning)**  
 - **Técnicas de XAI**: Grad-CAM, SHAP, LIME  
-- **Web**: Flask/Django + HTML/CSS/JS (frontend responsivo)  
-- **Banco de Dados** (opcional, se armazenar casos/testes)  
+- **Web**: Flask/Django + HTML/CSS/JS (frontend responsivo) 
 
 ---
 
 ## 🌍 1.11 Contexto de Uso
-O sistema será utilizado em **ambiente clínico-acadêmico**, como ferramenta de apoio para médicos e radiologistas.  
+O sistema será utilizado em **ambiente clínico**, como ferramenta de apoio para profissionais da saúde.  
 O **contexto de uso em IHC** é de **apoio à decisão crítica**, exigindo:  
 - **Segurança**: decisões diagnósticas afetam diretamente pacientes  
 - **Explicabilidade**: médicos precisam entender as razões da predição  
-- **Acessibilidade**: interface clara e responsiva, adaptada a diferentes dispositivos  
+- **Acessibilidade**: interface clara e intuitiva, adaptada a tomadas rápidas de decisão
