@@ -1,5 +1,3 @@
-# 📌 Conhecendo o Problema
-
 ## 👥 1.1 Membros da Equipe
 - **Enzo Pacheco Porfirio** – RA: *(colocar número completo)*  
 - **Gabriel Destro** – RA: *(colocar número completo)*  
