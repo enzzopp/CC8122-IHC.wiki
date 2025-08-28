@@ -1,6 +1,6 @@
 ## 👥 1.1 Membros da Equipe
-- **Enzo Pacheco Porfirio** – RA: *(colocar número completo)*  
-- **Gabriel Destro** – RA: *(colocar número completo)*  
+- **Enzo Pacheco Porfirio** – RA: *22225011-0*  
+- **Gabriel Destro** – RA: *24122059-9*  
 
 ---
 
