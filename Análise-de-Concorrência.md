@@ -30,14 +30,6 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-### 📱 Características Tecnológicas
-- Estão familiarizados com **sistemas digitais de gestão hospitalar** (HIS, RIS, PACS).  
-- Utilizam **plataformas de telemedicina** e ferramentas digitais em seu dia a dia.  
-- Requerem interfaces simples, intuitivas e responsivas, acessíveis em **desktop e dispositivos móveis**.  
-- Demandam soluções **seguras e compatíveis com regulamentações médicas**, como LGPD (Brasil) e HIPAA (EUA).  
-
----
-
 ## 🏆 2) Análise de Concorrência  
 📌 **Observação:** Concorrente não significa algo idêntico ao seu projeto, mas sim que atua **na mesma área**.
 
