@@ -58,10 +58,6 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 - **Compatibilidade com PACS**:  
   Integra-se facilmente aos sistemas de arquivamento e comunicação de imagens já usados em hospitais e clínicas.   
 
-**Limitações:**
-- **Dependência de Conectividade:** Pode ter desempenho reduzido em ambientes com TI limitada.  
-- **Necessidade de Supervisão Humana:** A decisão final continua sendo do profissional de saúde.  
-
 ---
 
 ### Experiência do Usuário (UX)
@@ -81,12 +77,6 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 - **Ferramentas internas de edição**: O usuário pode inserir círculos, setas e destaques diretamente na imagem, mantendo o processo prático e intuitivo.  
 
 - **Imagem centralizada**: A radiografia é exibida no centro da tela, garantindo foco total na análise clínica.  
-
----
-
-### Preços e Modelos de Negócio
-
-- Detalhes específicos de preços não são amplamente divulgados, é necessário cadastro e contato com a equipe da Qure AI para apresentação dos planos.  
 
 ---
 
@@ -136,10 +126,6 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 - **Integração com PACS**: Compatível com sistemas hospitalares de arquivamento e comunicação de imagens, permitindo adoção rápida em fluxos já existentes.  
 
 - **Certificações internacionais**: Possui marcação CE e é amplamente utilizado em hospitais de referência mundial, como o Hospital Albert Einstein (Brasil) e instituições em Cingapura.  
-
-**Limitações:**
-- Necessidade de validação local antes da adoção clínica.  
-- Dependência de conectividade e infraestrutura robusta de TI.  
 
 ---
 
