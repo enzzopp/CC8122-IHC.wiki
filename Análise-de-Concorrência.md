@@ -177,5 +177,3 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 ---
 
 
----
-
