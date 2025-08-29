@@ -33,49 +33,65 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 ## 🏆 2) Análise de Concorrência  
 
 ### 2.1 Principais Concorrentes
+
+---
+
 - **Nome:** Qure AI
 - **Link:** [qure.ai](https://www.qure.ai/)
 - **Descrição:** ferramenta de interpretação automática de radiografias de tórax, capaz de detectar várias anormalidades (como sinais de tuberculose, pneumonia, câncer de pulmão) em menos de um minuto. Possui certificações CE, aprovação da FDA e é endossada pela OMS.
 
 <img width="600" height="494" alt="Captura de tela 2025-08-28 203156" src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" />
 
-### 2.2 Características e Funcionalidades
-*(Liste as principais funções, fluxos de navegação e diferenciais de cada concorrente.)*
+### 2.2 Experiência do Usuário (UX)
 
-### 2.3 Experiência do Usuário (UX)
-*(Documente percepções de usabilidade, pontos fortes/fracos, pesquisas de satisfação ou reviews encontrados.)*
+**Pontos Fortes:**
+- **Visualização de Imagens DICOM**:  
+  Exibe imagens de raios-X em formato DICOM, permitindo a análise detalhada por anotações, desenhos e segmentações das áreas.
 
-### 2.4 Preços e Modelos de Negócio
-*(Indique se é pago/gratuito, modelo freemium, assinatura, licença vitalícia, etc.)*
+- **Sobreposições de IA**:  
+  Apresenta marcações automáticas nas imagens, destacando áreas de interesse, como nódulos pulmonares ou derrames pleurais.
 
-### 2.5 Padrões e Tendências de Mercado
-*(Quais padrões de design, interação e usabilidade estão sendo seguidos? Quais tendências tecnológicas aparecem nesses concorrentes?)*
+- **Relatórios Pré-preenchidos**:  
+  Gera relatórios automáticos com achados clínicos, que podem ser revisados e editados pelos radiologistas, economizando tempo na documentação.
 
-**Referências:**  
-*(Links e fontes consultadas sobre os concorrentes)*
+- **Notificações em Tempo Real**:  
+  Envia alertas para os profissionais de saúde sobre achados críticos, como nódulos pulmonares ou sinais de insuficiência cardíaca, facilitando a priorização de casos urgentes.
+
+- **Compatibilidade com PACS**:  
+  Integra-se facilmente com sistemas de arquivamento e comunicação de imagens (PACS), permitindo uma transição suave entre os sistemas existentes e a plataforma qXR.
+
+**Pontos Fracos:**
+- **Dependência de Conectividade:**  
+  Em ambientes com infraestrutura de TI limitada, a dependência de conectividade pode afetar o desempenho da ferramenta.
+
+- **Necessidade de Supervisão Humana:**  
+  Embora o qXR seja altamente preciso, a supervisão humana continua sendo essencial para garantir a precisão dos diagnósticos.
 
 ---
 
-## 🖥️ 3) Análise de Concorrência Baseada nos Softwares do Público-Alvo
-📌 **Observação:** Aqui não é concorrência direta, mas sim softwares que o público **já utiliza no dia a dia**.
+### 2.3 Preços e Modelos de Negócio
 
-### 3.1 Principais Softwares
-- **Nome:**  
-- **Link:**  
-- **Descrição:**  
-- **Imagens (prints/telas):**  
+- Detalhes específicos de preços não são amplamente divulgados, é necessário um cadastro prévio para apresentação dos planos.
 
-### 3.2 Características e Funcionalidades
-*(Liste como esses softwares ajudam o público em suas tarefas cotidianas.)*
+---
 
-### 3.3 Experiência do Usuário (UX)
-*(Percepções, pontos fortes, fraquezas, pesquisas de satisfação.)*
+### 2.4 Padrões e Tendências de Mercado
 
-### 3.4 Preços e Modelos de Negócio
-*(Planos, licenciamento, acesso gratuito/pago.)*
+**Padrões de Design e Interação:**
+- **Integração com Sistemas Existentes:** Projetado para se integrar facilmente com PACS.
+- **Interface Responsiva:** A plataforma é acessível via dispositivos móveis e desktop, permitindo acesso responsivo em diversas plataformas.
 
-### 3.5 Padrões e Tendências de Mercado
-*(Identifique práticas comuns que podem inspirar o desenvolvimento do seu sistema.)*
+**Tendências Tecnológicas:**
+- **Inteligência Artificial na Saúde:** Uso de IA para melhorar a precisão e eficiência no diagnóstico médico.
+- **Certificações Regulatórias:** Possui certificações como FDA e CE, garantindo conformidade com padrões internacionais de segurança e eficácia.
 
-**Referências:**  
-*(Links e fontes consultadas sobre os softwares analisados)*
+---
+
+**Referências:**
+- [Qure.ai](https://www.qure.ai/)
+- [Qure.ai Documentation](https://documentation.qure.ai/)
+- [Health AI Register – qXR](https://healthairegister.com/products/)
+- [Blackford Analysis – qXR Overview](https://blackfordanalysis.com/ai-portfolio-qureai-qxr)
+- [FDA Approval Documentation](https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230899.pdf)
+
+---
