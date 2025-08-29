@@ -145,17 +145,17 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ### Experiência do Usuário (UX)
 
-- **Heatmaps intuitivos**: As regiões suspeitas são destacadas em cores (verde, amarelo, vermelho) diretamente sobre a radiografia, guiando o olhar do radiologista para áreas críticas.  
+- **Mapas de calor intuitivos**: As regiões suspeitas são destacadas em cores (verde, amarelo e vermelho), permitindo que o radiologista identifique rapidamente áreas críticas sem esforço cognitivo elevado.  
 
-- **Centralização da imagem**: O exame é sempre exibido no centro da tela com interface limpa e clara, garantindo foco absoluto na radiografia.  
+- **Imagem centralizada e foco absoluto**: O exame é exibido no centro da tela em destaque, enquanto os elementos de interface permanecem discretos, garantindo máxima atenção ao conteúdo clínico.  
 
-- **Relatórios automáticos rápidos**: Reduzem significativamente o tempo gasto em documentação manual, melhorando a eficiência do fluxo de trabalho.  
+- **Menu lateral único e minimalista**: O sistema concentra todas as opções principais em um menu lateral simplificado, reduzindo distrações e focando exclusivamente na análise radiológica.  
 
-- **Interface responsiva**: Adaptada para monitores médicos de alta resolução e estações de trabalho comuns, garantindo boa legibilidade em diferentes dispositivos.  
+- **Botões rápidos e intuitivos**: Funções essenciais como **download de relatórios, exportação de imagens e ajustes básicos** ficam acessíveis em botões de fácil localização, otimizando a agilidade no uso diário.  
 
-- **Clareza visual e legibilidade**: Poucos elementos de interface, com foco em contraste adequado e organização equilibrada das informações.  
+- **Interface limpa e organizada**: Poucos elementos visuais, contraste adequado e distribuição equilibrada de informações, evitando poluição visual e melhorando a legibilidade.  
 
-- **Suporte à triagem em massa**: Ferramenta otimizada para contextos de saúde pública, como rastreamento de tuberculose em larga escala, com sensibilidade próxima de 90% (recomendada pela OMS).  
+- **Responsividade da interface**: Adaptada para diferentes monitores médicos de alta resolução e estações comuns, mantendo consistência visual e experiência fluida em qualquer dispositivo.  
 
 ---
 
