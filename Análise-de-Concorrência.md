@@ -1,6 +1,6 @@
 ---
 
-## 🎯 1) Público-Alvo
+# 🎯 1) Público-Alvo
 
 O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por **profissionais da área da saúde**, em especial **médicos radiologistas, pneumologistas, clínicos gerais e profissionais de diagnóstico por imagem**.  
 
@@ -30,11 +30,11 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-## 🏆 2) Análise de Concorrência  
+# 🏆 2) Análise de Concorrência  
 
 ---
 
-### 2.1 Qure AI
+## 2.1 Qure AI
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" width="400" />
