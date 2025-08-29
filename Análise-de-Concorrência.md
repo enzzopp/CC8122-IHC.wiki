@@ -36,9 +36,18 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ### **[Qure AI](https://www.qure.ai/)**
 
-<img width="600" height="494" alt="Captura de tela 2025-08-28 203156" src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" />
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" width="400" />
+  <img src="https://github.com/user-attachments/assets/2ed40df7-7dc4-4bdc-8dbe-0a673c37a5eb" width="450" />
+</div>
 
-### 2.2 Características e Experiência do Usuário (UX)
+### 2.1 Características e Funcionalidades
+
+
+
+---
+
+### 2.2 Experiência do Usuário (UX)
 
 **Pontos Fortes:**
 - **Visualização de Imagens DICOM**:  
