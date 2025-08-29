@@ -31,13 +31,13 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 ---
 
 ## 🏆 2) Análise de Concorrência  
-📌 **Observação:** Concorrente não significa algo idêntico ao seu projeto, mas sim que atua **na mesma área**.
 
 ### 2.1 Principais Concorrentes
-- **Nome:**  
-- **Link:**  
-- **Descrição:**  
-- **Imagens (prints/telas):**  
+- **Nome:** Qure AI
+- **Link:** [qure.ai](https://www.qure.ai/)
+- **Descrição:** ferramenta de interpretação automática de radiografias de tórax, capaz de detectar várias anormalidades (como sinais de tuberculose, pneumonia, câncer de pulmão) em menos de um minuto. Possui certificações CE, aprovação da FDA e é endossada pela OMS.
+
+<img width="600" height="494" alt="Captura de tela 2025-08-28 203156" src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" />
 
 ### 2.2 Características e Funcionalidades
 *(Liste as principais funções, fluxos de navegação e diferenciais de cada concorrente.)*
