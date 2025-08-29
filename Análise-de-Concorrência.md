@@ -34,7 +34,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-### **[Qure AI](https://www.qure.ai/)**
+### **Qure AI**
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" width="400" />
