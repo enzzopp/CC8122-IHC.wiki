@@ -43,7 +43,21 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ### Características e Funcionalidades
 
+- **Design minimalista e fluído**: A interface apresenta apenas as informações essenciais, evitando sobrecarga cognitiva e distrações desnecessárias. O foco permanece na imagem médica e nas anotações relevantes.  
 
+- **Tema escuro otimizado**: Utiliza contraste adequado e cores bem definidas, o que facilita a visualização de detalhes em exames de imagem e reduz a fadiga ocular em longos períodos de uso.  
+
+- **Menus laterais funcionais**: Oferecem opções de anotações específicas e personalizadas para achados clínicos, com diferentes funções para cada tipo de marcação, como destacar nódulos, áreas de consolidação ou derrames.  
+
+- **Menus superiores organizados**: Incluem opções de conta do usuário, configurações e acesso rápido à central de ajuda, mantendo a interface intuitiva e acessível.  
+
+- **Distribuição clara de informações**: Os elementos visuais e textuais são dispostos de forma equilibrada, facilitando a navegação e evitando sobreposição de conteúdos.  
+
+- **Responsividade**: O sistema é adaptável a diferentes tamanhos de tela (monitores, tablets e smartphones), garantindo uma experiência consistente em múltiplos dispositivos.  
+
+- **Ferramentas internas de edição**: Sobre a própria imagem, o usuário pode acessar um menu com ferramentas simples de marcação e edição, como círculos, setas e destaques em regiões suspeitas.  
+
+- **Imagem centralizada**: O exame é sempre exibido no centro da tela, garantindo o foco principal no diagnóstico e facilitando a interpretação detalhada pelo usuário. 
 
 ---
 
