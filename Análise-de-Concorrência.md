@@ -43,74 +43,151 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ### Características e Funcionalidades
 
-- **Design minimalista e fluído**: A interface apresenta apenas as informações essenciais, evitando sobrecarga cognitiva e distrações desnecessárias. O foco permanece na imagem médica e nas anotações relevantes.  
+- **Visualização de Imagens DICOM**:  
+  Permite a análise detalhada de radiografias com ferramentas de zoom, contraste e segmentação.  
 
-- **Tema escuro otimizado**: Utiliza contraste adequado e cores bem definidas, o que facilita a visualização de detalhes em exames de imagem e reduz a fadiga ocular em longos períodos de uso.  
+- **Sobreposições de IA**:  
+  Identifica automaticamente áreas suspeitas (ex.: nódulos, consolidações, derrames pleurais) e aplica marcações visuais.  
 
-- **Menus laterais funcionais**: Oferecem opções de anotações específicas e personalizadas para achados clínicos, com diferentes funções para cada tipo de marcação, como destacar nódulos, áreas de consolidação ou derrames.  
+- **Relatórios Pré-preenchidos**:  
+  Gera relatórios automáticos com achados clínicos que podem ser revisados e editados, reduzindo o tempo de documentação.  
 
-- **Menus superiores organizados**: Incluem opções de conta do usuário, configurações e acesso rápido à central de ajuda, mantendo a interface intuitiva e acessível.  
+- **Notificações em Tempo Real**:  
+  Emite alertas imediatos sobre achados críticos (como sinais de insuficiência cardíaca ou lesões graves), ajudando na priorização de casos.  
 
-- **Distribuição clara de informações**: Os elementos visuais e textuais são dispostos de forma equilibrada, facilitando a navegação e evitando sobreposição de conteúdos.  
+- **Compatibilidade com PACS**:  
+  Integra-se facilmente aos sistemas de arquivamento e comunicação de imagens já usados em hospitais e clínicas.   
 
-- **Responsividade**: O sistema é adaptável a diferentes tamanhos de tela (monitores, tablets e smartphones), garantindo uma experiência consistente em múltiplos dispositivos.  
-
-- **Ferramentas internas de edição**: Sobre a própria imagem, o usuário pode acessar um menu com ferramentas simples de marcação e edição, como círculos, setas e destaques em regiões suspeitas.  
-
-- **Imagem centralizada**: O exame é sempre exibido no centro da tela, garantindo o foco principal no diagnóstico e facilitando a interpretação detalhada pelo usuário. 
+**Limitações:**
+- **Dependência de Conectividade:** Pode ter desempenho reduzido em ambientes com TI limitada.  
+- **Necessidade de Supervisão Humana:** A decisão final continua sendo do profissional de saúde.  
 
 ---
 
 ### Experiência do Usuário (UX)
 
-**Pontos Fortes:**
-- **Visualização de Imagens DICOM**:  
-  Exibe imagens de raios-X em formato DICOM, permitindo a análise detalhada por anotações, desenhos e segmentações das áreas.
+- **Design minimalista e fluído**: Mostra apenas informações essenciais, evitando poluição visual e mantendo o foco na imagem médica.  
 
-- **Sobreposições de IA**:  
-  Apresenta marcações automáticas nas imagens, destacando áreas de interesse, como nódulos pulmonares ou derrames pleurais.
+- **Tema escuro otimizado**: Facilita a leitura de detalhes finos em exames, com contraste adequado e cores bem definidas, reduzindo fadiga visual.  
 
-- **Relatórios Pré-preenchidos**:  
-  Gera relatórios automáticos com achados clínicos, que podem ser revisados e editados pelos radiologistas, economizando tempo na documentação.
+- **Menus laterais funcionais**: Disponibilizam ferramentas de anotação personalizáveis, permitindo marcações específicas para diferentes achados.  
 
-- **Notificações em Tempo Real**:  
-  Envia alertas para os profissionais de saúde sobre achados críticos, como nódulos pulmonares ou sinais de insuficiência cardíaca, facilitando a priorização de casos urgentes.
+- **Menus superiores organizados**: Concentram opções de conta, configurações e ajuda em um só local, facilitando a navegação.  
 
-- **Compatibilidade com PACS**:  
-  Integra-se facilmente com sistemas de arquivamento e comunicação de imagens (PACS), permitindo uma transição suave entre os sistemas existentes e a plataforma qXR.
+- **Distribuição clara de informações**: Layout organizado que separa imagem, anotações e relatórios de forma limpa.  
 
-**Pontos Fracos:**
-- **Dependência de Conectividade:**  
-  Em ambientes com infraestrutura de TI limitada, a dependência de conectividade pode afetar o desempenho da ferramenta.
+- **Responsividade**: Interface adaptável a diversos tamanhos de tela (monitores médicos, tablets e celulares), sem perder legibilidade.  
 
-- **Necessidade de Supervisão Humana:**  
-  Embora o qXR seja altamente preciso, a supervisão humana continua sendo essencial para garantir a precisão dos diagnósticos.
+- **Ferramentas internas de edição**: O usuário pode inserir círculos, setas e destaques diretamente na imagem, mantendo o processo prático e intuitivo.  
+
+- **Imagem centralizada**: A radiografia é exibida no centro da tela, garantindo foco total na análise clínica.  
 
 ---
 
 ### Preços e Modelos de Negócio
 
-- Detalhes específicos de preços não são amplamente divulgados, é necessário um cadastro prévio para apresentação dos planos.
+- Detalhes específicos de preços não são amplamente divulgados, é necessário cadastro e contato com a equipe da Qure AI para apresentação dos planos.  
 
 ---
 
 ### Padrões e Tendências de Mercado
 
 **Padrões de Design e Interação:**
-- **Integração com Sistemas Existentes:** Projetado para se integrar facilmente com PACS.
-- **Interface Responsiva:** A plataforma é acessível via dispositivos móveis e desktop, permitindo acesso responsivo em diversas plataformas.
+- Interface responsiva, adaptável a diferentes dispositivos.  
+- Integração com PACS e sistemas hospitalares já utilizados.  
 
 **Tendências Tecnológicas:**
-- **Inteligência Artificial na Saúde:** Uso de IA para melhorar a precisão e eficiência no diagnóstico médico.
-- **Certificações Regulatórias:** Possui certificações como FDA e CE, garantindo conformidade com padrões internacionais de segurança e eficácia.
+- Adoção crescente da **IA em diagnóstico médico**.  
+- Ênfase em **explicabilidade e confiabilidade clínica**.  
+- Certificações internacionais (FDA, CE) garantindo qualidade e segurança.  
 
 ---
 
 **Referências:**
-- [Qure.ai](https://www.qure.ai/)
-- [Qure.ai Documentation](https://documentation.qure.ai/)
-- [Health AI Register – qXR](https://healthairegister.com/products/)
-- [Blackford Analysis – qXR Overview](https://blackfordanalysis.com/ai-portfolio-qureai-qxr)
-- [FDA Approval Documentation](https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230899.pdf)
+- [Qure.ai](https://www.qure.ai/)  
+- [Qure.ai Documentation](https://documentation.qure.ai/)  
+- [Health AI Register – qXR](https://healthairegister.com/products/)  
+- [Blackford Analysis – qXR Overview](https://blackfordanalysis.com/ai-portfolio-qureai-qxr)  
+- [FDA Approval Documentation](https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230899.pdf)  
 
 ---
+
+## 2.2 Lunit INSIGHT CXR
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/71a079ab-6052-4b4f-b9ad-3c57e94c2196" width="400" />
+  <img src="https://github.com/user-attachments/assets/63a9c44f-8462-45e5-be18-9467cb312e9f" width="450" />
+</div>
+
+### Características e Funcionalidades
+
+- **Detecção avançada de anomalias**: Reconhece até 10 achados principais em radiografias de tórax, incluindo nódulos, consolidações, pneumotórax e efusões pleurais, com precisão de 97% a 99%.  
+
+- **DualScan System (CXR4)**: Utiliza dois motores de IA — um focado em identificar achados clínicos relevantes e outro em filtrar automaticamente exames normais, otimizando o fluxo de trabalho.  
+
+- **Triagem de exames normais**: É capaz de descartar até 92% dos casos normais da triagem manual, sem comprometer a detecção de 95% dos achados urgentes e críticos.  
+
+- **Comparação temporal de exames**: Permite acompanhar automaticamente a evolução de achados clínicos entre exames anteriores e atuais, facilitando o monitoramento de doenças.  
+
+- **Mapas visuais e scores de anormalidade**: Gera heatmaps e contornos sobre a imagem, além de fornecer uma pontuação de anormalidade para cada exame.  
+
+- **Relatórios estruturados**: Produz relatórios automáticos com descrição de achados clínicos e níveis de anormalidade, otimizando a documentação e priorização de casos.  
+
+- **Integração com PACS**: Compatível com sistemas hospitalares de arquivamento e comunicação de imagens, permitindo adoção rápida em fluxos já existentes.  
+
+- **Certificações internacionais**: Possui marcação CE e é amplamente utilizado em hospitais de referência mundial, como o Hospital Albert Einstein (Brasil) e instituições em Cingapura.  
+
+**Limitações:**
+- Necessidade de validação local antes da adoção clínica.  
+- Dependência de conectividade e infraestrutura robusta de TI.  
+
+---
+
+### Experiência do Usuário (UX)
+
+- **Heatmaps intuitivos**: As regiões suspeitas são destacadas em cores (verde, amarelo, vermelho) diretamente sobre a radiografia, guiando o olhar do radiologista para áreas críticas.  
+
+- **Centralização da imagem**: O exame é sempre exibido no centro da tela com interface limpa e clara, garantindo foco absoluto na radiografia.  
+
+- **Relatórios automáticos rápidos**: Reduzem significativamente o tempo gasto em documentação manual, melhorando a eficiência do fluxo de trabalho.  
+
+- **Interface responsiva**: Adaptada para monitores médicos de alta resolução e estações de trabalho comuns, garantindo boa legibilidade em diferentes dispositivos.  
+
+- **Clareza visual e legibilidade**: Poucos elementos de interface, com foco em contraste adequado e organização equilibrada das informações.  
+
+- **Suporte à triagem em massa**: Ferramenta otimizada para contextos de saúde pública, como rastreamento de tuberculose em larga escala, com sensibilidade próxima de 90% (recomendada pela OMS).  
+
+---
+
+### Preços e Modelos de Negócio
+
+- Informações detalhadas de preços não são amplamente divulgadas. O acesso geralmente ocorre por meio de contato com representantes locais ou parceiros autorizados.  
+
+---
+
+### Padrões e Tendências de Mercado
+
+**Padrões de Design e Interação:**
+- Interface minimalista com foco na imagem radiológica.  
+- Uso de **heatmaps coloridos** como ferramenta de apoio ao diagnóstico.  
+- Relatórios estruturados e integrados ao fluxo de trabalho clínico.  
+
+**Tendências Tecnológicas:**
+- Crescente uso da IA em triagem clínica e programas de saúde pública (tuberculose, COVID-19, pneumonia).  
+- Integração cada vez maior com PACS e sistemas de gestão hospitalar.  
+- Reconhecimento internacional com **validação científica robusta** em periódicos como *Radiology*.  
+
+---
+
+**Referências:**
+- [Lunit.io – Insight CXR](https://www.lunit.io/products/cxr)  
+- [Blackford Analysis – Lunit INSIGHT CXR](https://blackfordanalysis.com/ai-portfolio-lunit-insight-cxr)  
+- [Strattner – Lunit no Brasil](https://www.strattner.com.br/produtos-digitais/lunit-insight-cxr/)  
+- [Radiology – Estudo comparativo](https://pubs.rsna.org/doi/full/10.1148/radiol.212874)  
+- [PRNewswire – Performance em nódulos pulmonares](https://www.prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html)  
+
+---
+
+
+---
+
