@@ -147,6 +147,8 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 - **Mapas de calor intuitivos**: As regiões suspeitas são destacadas em cores (verde, amarelo e vermelho), permitindo que o radiologista identifique rapidamente áreas críticas sem esforço cognitivo elevado.  
 
+- **Gráfico de legenda de calor**: A interface inclui uma legenda visual que indica a intensidade dos achados (de “baixa suspeita” até “alta suspeita”), ajudando na interpretação rápida e padronizada dos resultados.
+
 - **Imagem centralizada e foco absoluto**: O exame é exibido no centro da tela em destaque, enquanto os elementos de interface permanecem discretos, garantindo máxima atenção ao conteúdo clínico.  
 
 - **Menu lateral único e minimalista**: O sistema concentra todas as opções principais em um menu lateral simplificado, reduzindo distrações e focando exclusivamente na análise radiológica.  
