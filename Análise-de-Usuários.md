@@ -1,8 +1,8 @@
-# Personas
+# Personas 
 
 ## Persona Primária
 
-**Dr. Marcos Boteiro, radiologista**  
+**Dr. Marcos Boteiro, radiologista – “não confio em números sozinhos, preciso ver as evidências”**  
 
 Marcos Boteiro, de 42 anos, é médico radiologista há mais de 15 anos. Trabalha em um hospital de médio porte e também presta serviços em uma clínica particular. Durante seu dia, analisa dezenas de radiografias de tórax, muitas vezes em plantões longos e sob pressão para emitir laudos rápidos e precisos. Seu histórico de carreira é marcado por constante contato com novas tecnologias, mas ele mantém uma postura crítica: só adota algo quando entende exatamente como funciona.  
 
@@ -14,14 +14,30 @@ Seu objetivo é reduzir o tempo de análise de cada exame sem abrir mão da segu
 
 ## Persona Secundária
 
-**Augusto Carrara, gestor hospitalar**
+**João Ferreira, paciente – “fico mais tranquilo quando consigo ver o que o médico mostra”**  
 
-Agusto Carrara, de 57 anos, é administrador formado em gestão hospitalar e atua como diretor operacional em um hospital privado de grande porte. Não possui formação médica, mas é o responsável por aprovar novas tecnologias, analisando custos, benefícios e impactos no fluxo de trabalho da equipe clínica.  
+João Ferreira, de 56 anos, trabalha como bancário e é pai de duas filhas. Ele não tem nenhum conhecimento técnico em medicina ou em inteligência artificial, mas se preocupa bastante com sua saúde e gosta de entender o que acontece quando faz exames.  
+
+Em algumas consultas que já teve, João recebeu laudos cheios de termos médicos difíceis de compreender. Isso o deixou inseguro, pois sentiu que estava apenas “confiando às cegas” na palavra do profissional. Por outro lado, quando algum médico mostrou a imagem do exame e apontou visualmente a área que indicava o problema, João se sentiu muito mais confiante e tranquilo.  
+
+Seu maior objetivo é **entender de forma simples o que acontece com sua saúde**. Não precisa de detalhes técnicos ou números, apenas de uma explicação clara que dê segurança de que o médico está certo.  
+
+João se frustra quando recebe diagnósticos apresentados apenas em texto, sem nenhuma explicação visual. Para ele, é essencial enxergar as regiões destacadas na radiografia, mesmo sem compreender profundamente. Assim, sente que pode confiar mais no médico e no tratamento proposto.  
+
+Para João, não importa saber que existe um sistema de inteligência artificial por trás. O que importa é sentir que há **transparência e clareza** na forma como o diagnóstico é explicado pelo médico.  
+
+---
+
+## Persona Extrema  
+
+**Augusto Carrara, gestor hospitalar – “se não for confiável e eficiente, não entra no hospital”**  
+
+Augusto Carrara, de 57 anos, é administrador formado em gestão hospitalar e atua como diretor operacional em um hospital privado de grande porte. Não possui formação médica, mas é o responsável por aprovar novas tecnologias, analisando custos, benefícios e impactos no fluxo de trabalho da equipe clínica.  
 
 Seu cotidiano é repleto de reuniões com médicos, biomédicos, equipe de TI e fornecedores de tecnologia. Enxerga os sistemas de inteligência artificial como uma oportunidade de otimizar processos, mas teme investir em soluções que não tragam **confiabilidade clínica** ou que enfrentem resistência por parte dos profissionais de saúde.  
 
 Augusto valoriza dados objetivos: quer ver relatórios claros de desempenho, indicadores de eficiência e evidências de que a IA realmente reduz tempo de análise e melhora a segurança diagnóstica. Seu foco é garantir que qualquer tecnologia implantada aumente a credibilidade do hospital e ofereça retorno em termos de eficiência nos processos e reputação ao hospital.  
 
-Seu maior objetivo é implementar ferramentas inovadoras que tragam **diferencial competitivo** ao hospital, mas que também sejam **éticas, transparentes e juridicamente seguras**. Ele se frustra quando fornecedores tecnológicos apresentam soluções não transparentes, difíceis de integrar com os processsos já existentes ou que não têm aceitação por parte dos médicos.  
+Seu maior objetivo é implementar ferramentas inovadoras que tragam **diferencial competitivo** ao hospital, mas que também sejam **éticas, transparentes e juridicamente seguras**. Ele se frustra quando fornecedores tecnológicos apresentam soluções não transparentes, difíceis de integrar com os processos já existentes ou que não têm aceitação por parte dos médicos.  
 
 Para Augusto, uma IA só será adotada se for **clara, confiável e integrável** ao ecossistema hospitalar.  
