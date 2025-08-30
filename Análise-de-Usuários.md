@@ -149,31 +149,19 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 
 # Contexto de Uso
 
-O contexto influencia diretamente o processo de uso da ferramenta e, consequentemente, seu projeto.  
-Além disso, mescla aspectos sociais com o modelo de usuário, moldando a forma como a tecnologia é percebida e integrada no ambiente clínico.
-
----
-
-## 📖 Narrativa
-
-A ferramenta será utilizada em **clínicas de radiologia, hospitais de médio porte e consultórios médicos**, em condições variadas que refletem a realidade do dia a dia.  
-
----
-
 ## 📍 Ambiente físico
 
 - Exames podem ser visualizados em **monitores de desktop comuns**, mas também em **tablets e celulares**, quando há necessidade de mobilidade ou consultas rápidas.  
 - Nem sempre há iluminação controlada: algumas salas contam com janelas e luz natural, outras usam iluminação fluorescente padrão.  
 - Muitas vezes não há **monitores médicos especializados**, apenas equipamentos básicos.  
-- O piso costuma ser frio e fácil de limpar, mas as cadeiras e mobiliário nem sempre oferecem ergonomia adequada.  
-- O nível de ruído varia: alguns espaços são silenciosos, outros têm **conversas, telefones e movimentação constante de pessoas**.  
+- O nível de ruído varia: alguns espaços são silenciosos, outros têm **conversas, telefones e movimentação constante de pessoas e crianças**.  
 
 ---
 
 ## 👨‍⚕️ Comportamento das pessoas
 
 - **Radiologista:** realiza a maior parte das análises em estações fixas (PCs), mas pode acessar exames também em tablets ou celulares, em meio a interrupções ocasionais (colegas pedindo opiniões, telefonemas).  
-- **Paciente:** não acessa diretamente o sistema, mas vê a radiografia em um monitor comum ou tablet, quando o médico mostra as áreas de interesse destacadas para explicar o diagnóstico.  
+- **Paciente:** não acessa diretamente o sistema, mas vê a radiografia em um monitor comum ou tablet, quando o médico mostra as áreas de interesse destacadas para explicar o diagnóstico em alguns casos.  
 - **Gestor hospitalar (persona extrema):** observa a adoção do sistema de forma indireta, preocupado com custo, integração e aceitação pela equipe.  
 
 ---
@@ -185,10 +173,3 @@ A ferramenta será utilizada em **clínicas de radiologia, hospitais de médio p
 - O ambiente social é marcado por **pressão de tempo, sobrecarga de exames e colaboração multidisciplinar**.  
 
 ---
-
-## 🖥️ Influência no projeto
-
-- O sistema deve ser **responsivo**, funcionando de forma clara e legível em **monitores, tablets e celulares**.  
-- A interface precisa ter **alto contraste e simplicidade**, adaptando-se a ambientes com iluminação variada.  
-- Deve permitir interações rápidas, com **poucos cliques**, para não atrapalhar o fluxo de trabalho em locais movimentados.  
-- As explicações visuais devem ser simples, para que o médico possa apresentá-las facilmente a pacientes em diferentes dispositivos.  
