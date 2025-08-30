@@ -9,7 +9,7 @@ Clique em cada entrega para acessar os detalhes.
 ## 📑 Entregas
 
 - [x] [Entrega 1 - Conhecendo o Problema](./Conhecendo-o-Problema)  
-- [x] [Entrega 2 - Análise de Concorrência](./Entrega-2-Levantamento-de-Requisitos)  
+- [x] [Entrega 2 - Análise de Concorrência](./Análise-de-Concorrência)  
 - [ ] [Entrega 3 - Análise de Usuários](./Entrega-3-Analise-de-Usuarios)  
 - [ ] [Entrega 4 - Cenário Análise Problema](./Entrega-4-Prototipo-Inicial)  
 - [ ] [Entrega 5 - Arquitetura do Sistema](./Entrega-5-Arquitetura-do-Sistema)  
