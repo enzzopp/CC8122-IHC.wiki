@@ -41,3 +41,111 @@ Augusto valoriza dados objetivos: quer ver relatórios claros de desempenho, ind
 Seu maior objetivo é implementar ferramentas inovadoras que tragam **diferencial competitivo** ao hospital, mas que também sejam **éticas, transparentes e juridicamente seguras**. Ele se frustra quando fornecedores tecnológicos apresentam soluções não transparentes, difíceis de integrar com os processos já existentes ou que não têm aceitação por parte dos médicos.  
 
 Para Augusto, uma IA só será adotada se for **clara, confiável e integrável** ao ecossistema hospitalar.  
+
+---
+
+# Mapa da Empatia
+
+# Mapas de Empatia
+
+---
+
+## 🩺 Persona Primária – Dr. Marcos Boteiro (Radiologista)
+
+**O que pensa e sente?**  
+- Preocupação com a responsabilidade do diagnóstico.  
+- Desconfiança de sistemas que não explicam suas decisões.  
+- Valoriza clareza, transparência e interpretabilidade.  
+
+**O que ouve?**  
+- Pressão de colegas e gestores para maior produtividade.  
+- Discussões sobre novas tecnologias em congressos médicos.  
+- Resistência de alguns pares à adoção da IA.  
+
+**O que vê?**  
+- Radiografias em grande volume, sob pressão de tempo.  
+- Sistemas complexos e pouco intuitivos no hospital.  
+- Exemplos de falhas em ferramentas de “caixa-preta”.  
+
+**O que fala e faz?**  
+- Questiona a confiabilidade de sistemas automáticos.  
+- Pede transparência e explicações visuais.  
+- Usa novas tecnologias apenas como apoio, não substituição.  
+
+**Dores**  
+- Laudos automatizados sem justificativa clara.  
+- Interfaces confusas e poluídas.  
+- Sobrecarga de exames e pressão por rapidez.  
+
+**Necessidades**  
+- Apoio diagnóstico com **explicações visuais**.  
+- Interface limpa, simples e prática.  
+- Redução do tempo de análise sem perda de qualidade.  
+
+---
+
+## 👨‍👩‍👧 Persona Secundária – João Ferreira (Paciente)
+
+**O que pensa e sente?**  
+- Quer segurança e clareza sobre sua saúde.  
+- Fica ansioso com termos médicos complicados.  
+- Se sente mais confiante quando entende visualmente.  
+
+**O que ouve?**  
+- Médicos usando linguagem técnica.  
+- Explicações que muitas vezes soam difíceis de acompanhar.  
+- Notícias sobre confiança (ou desconfiança) na tecnologia na saúde.  
+
+**O que vê?**  
+- Radiografias mostradas pelo médico.  
+- Áreas destacadas na imagem (mapas de calor) apontadas pelo especialista.  
+- Relatórios médicos, geralmente cheios de termos técnicos.  
+
+**O que fala e faz?**  
+- Pergunta: “Onde está o problema?”  
+- Busca explicações claras e diretas do médico.  
+- Compartilha suas preocupações com familiares.  
+
+**Dores**  
+- Receber laudos frios, só em texto.  
+- Não entender o vocabulário médico.  
+- Ficar inseguro por não visualizar o diagnóstico.  
+
+**Necessidades**  
+- Ver a área do exame que justifica o diagnóstico.  
+- Explicação simples, em linguagem acessível.  
+- Sentir clareza e transparência na comunicação do médico.  
+
+---
+
+## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
+
+**O que pensa e sente?**  
+- Preocupado com custos, eficiência e reputação do hospital.  
+- Cautela em investir em sistemas pouco confiáveis.  
+- Busca diferenciais competitivos no mercado.  
+
+**O que ouve?**  
+- Demandas de médicos pedindo ferramentas mais explicáveis.  
+- Propostas de fornecedores de tecnologia.  
+- Conselhos de TI sobre integrações e segurança.  
+
+**O que vê?**  
+- Relatórios de produtividade e eficiência do hospital.  
+- Sistemas que nem sempre “conversam” entre si (PACS, prontuário).  
+- Resistência dos médicos em adotar soluções de IA.  
+
+**O que fala e faz?**  
+- Pergunta: “Vale a pena investir? O que muda na prática?”  
+- Cobra resultados objetivos em relatórios.  
+- Exige segurança jurídica e técnica antes de aprovar a tecnologia.  
+
+**Dores**  
+- Soluções caras sem comprovação de eficácia.  
+- Falta de integração entre sistemas.  
+- Resistência da equipe médica à adoção da IA.  
+
+**Necessidades**  
+- Dados objetivos (relatórios, métricas de eficiência).  
+- Sistemas transparentes e confiáveis.  
+- Garantia de segurança ética e jurídica.  
