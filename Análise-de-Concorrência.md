@@ -7,7 +7,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 ---
 
 ### 👥 Características Demográficas
-- **Idade:** ampla faixa etária (25 a 65+ anos), contemplando desde médicos residentes em início de carreira até especialistas experientes.  
+- **Idade:** ampla faixa etária (25 a 75 anos), contemplando desde médicos residentes em início de carreira até especialistas experientes.  
 - **Localização:** maior concentração em **grandes centros urbanos e hospitais de referência**, onde há maior volume de exames e adoção de tecnologias emergentes.  
 - **Formação acadêmica:** nível superior e especializações médicas (radiologia, pneumologia, clínica geral).  
 - **Instituições:** hospitais públicos, privados, clínicas de diagnóstico por imagem.  
@@ -21,9 +21,8 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-### 🧠 Características Comportamentais
-- Enfrentam o desafio de interpretar sistemas de **Inteligência Artificial "caixa-preta"**, sem explicações claras para suas decisões.  
-- Demonstram **resistência e desconfiança** em adotar novas tecnologias quando não há interpretabilidade, o que representa riscos éticos e profissionais.  
+### 🧠 Características Comportamentais 
+- Demonstram **resistência e desconfiança** em adotar novas tecnologias.  
 - Valorizam a **explicabilidade e a transparência**, desejando compreender os critérios que levaram o algoritmo a uma decisão.  
 - Buscam ferramentas que ofereçam **apoio confiável, transparente e seguro**, alinhadas à **medicina baseada em evidências**.  
 - Necessitam de sistemas que forneçam não apenas resultados (ex.: *“pneumonia detectada”*), mas também **justificativas visuais e contextualizadas** para aumentar a confiabilidade clínica da solução.  
@@ -149,7 +148,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ### Preços e Modelos de Negócio
 
-- Informações detalhadas de preços não são amplamente divulgadas. O acesso geralmente ocorre por meio de contato com representantes locais ou parceiros autorizados.  
+- Informações detalhadas de preços não são amplamente divulgadas. O acesso geralmente ocorre por meio de contato com representantes locais ou parceiros autorizados.
 
 ---
 
