@@ -1,6 +1,6 @@
 # Personas 
 
-## Persona Primária
+## Persona Primária 🩺
 
 **Dr. Marcos Boteiro, radiologista – “não confio em números sozinhos, preciso ver as evidências”**  
 
@@ -12,7 +12,7 @@ Seu objetivo é reduzir o tempo de análise de cada exame sem abrir mão da segu
 
 ---
 
-## Persona Secundária
+## Persona Secundária 👨‍👩‍👧
 
 **João Ferreira, paciente – “fico mais tranquilo quando consigo ver o que o médico mostra”**  
 
@@ -28,7 +28,7 @@ Para João, não importa saber que existe um sistema de inteligência artificial
 
 ---
 
-## Persona Extrema  
+## Persona Extrema 🏥
 
 **Augusto Carrara, gestor hospitalar – “se não for confiável e eficiente, não entra no hospital”**  
 
@@ -43,8 +43,6 @@ Seu maior objetivo é implementar ferramentas inovadoras que tragam **diferencia
 Para Augusto, uma IA só será adotada se for **clara, confiável e integrável** ao ecossistema hospitalar.  
 
 ---
-
-# Mapa da Empatia
 
 # Mapas de Empatia
 
