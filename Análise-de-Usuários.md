@@ -91,12 +91,11 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 
 **O que ouve?**  
 - Médicos usando linguagem técnica.  
-- Explicações que muitas vezes soam difíceis de acompanhar.  
-- Notícias sobre confiança (ou desconfiança) na tecnologia na saúde.  
+- Explicações não convincentes.  
+- Notícias sobre erro no diagnóstico cometido por sistemas de IA.  
 
 **O que vê?**  
-- Radiografias mostradas pelo médico.  
-- Áreas destacadas na imagem (mapas de calor) apontadas pelo especialista.  
+- Radiografias mostradas pelo médico sem marcações e/ou rabiscos.   
 - Relatórios médicos, geralmente cheios de termos técnicos.  
 
 **O que fala e faz?**  
@@ -111,7 +110,7 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 
 **Necessidades**  
 - Ver a área do exame que justifica o diagnóstico.  
-- Explicação simples, em linguagem acessível.  
+- Explicação simples, em linguagem acessível e visual.  
 - Sentir clareza e transparência na comunicação do médico.  
 
 ---
@@ -124,13 +123,13 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 - Busca diferenciais competitivos no mercado.  
 
 **O que ouve?**  
-- Demandas de médicos pedindo ferramentas mais explicáveis.  
+- Demandas de médicos pedindo ferramentas mais transparentes.  
 - Propostas de fornecedores de tecnologia.  
 - Conselhos de TI sobre integrações e segurança.  
 
 **O que vê?**  
 - Relatórios de produtividade e eficiência do hospital.  
-- Sistemas que nem sempre “conversam” entre si (PACS, prontuário).  
+- Sistemas que nem sempre se integram ao processo hospitalar.  
 - Resistência dos médicos em adotar soluções de IA.  
 
 **O que fala e faz?**  
@@ -141,7 +140,7 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 **Dores**  
 - Soluções caras sem comprovação de eficácia.  
 - Falta de integração entre sistemas.  
-- Resistência da equipe médica à adoção da IA.  
+- Resistência da equipe médica à adoção de ferramentas com IA.  
 
 **Necessidades**  
 - Dados objetivos (relatórios, métricas de eficiência).  
