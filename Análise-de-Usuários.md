@@ -151,7 +151,7 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 
 ## 📍 Ambiente físico
 
-- Exames podem ser visualizados em **monitores de desktop comuns**, mas também em **tablets e celulares**, quando há necessidade de mobilidade ou consultas rápidas.  
+- Exames podem ser visualizados em **monitores de desktop comuns**, mas também em **tablets**, quando há necessidade de mobilidade ou consultas rápidas.  
 - Nem sempre há iluminação controlada: algumas salas contam com janelas e luz natural, outras usam iluminação fluorescente padrão.  
 - Muitas vezes não há **monitores médicos especializados**, apenas equipamentos básicos.  
 - O nível de ruído varia: alguns espaços são silenciosos, outros têm **conversas, telefones e movimentação constante de pessoas e crianças**.  
@@ -160,7 +160,7 @@ Para Augusto, uma IA só será adotada se for **clara, confiável e integrável*
 
 ## 👨‍⚕️ Comportamento das pessoas
 
-- **Radiologista:** realiza a maior parte das análises em estações fixas (PCs), mas pode acessar exames também em tablets ou celulares, em meio a interrupções ocasionais (colegas pedindo opiniões, telefonemas).  
+- **Radiologista:** realiza a maior parte das análises em estações fixas (PCs), mas pode acessar exames também em tablets, em meio a interrupções ocasionais (colegas pedindo opiniões, telefonemas).  
 - **Paciente:** não acessa diretamente o sistema, mas vê a radiografia em um monitor comum ou tablet, quando o médico mostra as áreas de interesse destacadas para explicar o diagnóstico em alguns casos.  
 - **Gestor hospitalar (persona extrema):** observa a adoção do sistema de forma indireta, preocupado com custo, integração e aceitação pela equipe.  
 
