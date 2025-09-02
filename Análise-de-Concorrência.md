@@ -71,7 +71,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 - **Distribuição clara de informações**: Layout organizado que separa imagem, anotações e relatórios de forma limpa.  
 
-- **Responsividade**: Interface adaptável a diversos tamanhos de tela (monitores médicos, tablets e celulares), sem perder legibilidade.  
+- **Responsividade**: Interface adaptável a diversos tamanhos de tela (monitores médicos, tablets), sem perder legibilidade.  
 
 - **Ferramentas internas de edição**: O usuário pode inserir círculos, setas e destaques diretamente na imagem, mantendo o processo prático e intuitivo.  
 
