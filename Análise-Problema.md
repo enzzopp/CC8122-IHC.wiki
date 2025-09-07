@@ -28,7 +28,7 @@ Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora 
 
 10. Quais as consequências caso o sistema apresente um erro de diagnóstico?
 
-## Cenário após Refinamento
+# Cenário após Refinamento
 
 Durante um plantão rotineiro, Dr. Marcos Boteiro inicia mais uma tarde diante do seu monitor, entre laudos e radiografias de tórax. No corredor ao lado da sala, o ambiente é típico de um hospital em movimento: choro de crianças, macas indo e vindo, pacientes ansiosos aguardando atendimento. O zumbido contínuo do ar-condicionado preenche o fundo sonoro da sala [6].
 
