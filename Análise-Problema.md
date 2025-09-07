@@ -40,10 +40,4 @@ Diante da situação, Marcos se vê em um dilema: deve confiar em um sistema que
 
 Após alguns minutos de reflexão, decide seguir a própria experiência. Desconsidera o resultado automático e registra seu parecer: exame sem alterações significativas, paciente sem sinais evidentes de pneumonia [2].
 
-Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora afirme que está tudo certo, sua voz carrega uma leve hesitação, deixando transparecer a insegurança gerada pela divergência com a máquina [3][8].
-
-João agradece e vai embora com o exame em mãos. Mas, em casa, algo não sai da cabeça. Inseguro, ele decide pesquisar por conta própria. Procura por sinais visuais de pneumonia em radiografias, assiste vídeos, compara imagens. Mas tudo parece confuso, técnico demais. O atendimento havia acabado, mas a incerteza seguiu com ele. E se o resultado não estivesse correto? E se estivesse com Pneumonia? [10]
-
-Nos dias seguintes, o diretor operacional do hospital, Augusto Carrara, iniciou uma rodada de reuniões para colher feedbacks sobre a nova tecnologia  [8]. Os relatos foram consistentes: a maioria dos médicos demonstrava desconfiança crescente [7]. A ferramenta, prometida como um avanço em agilidade e apoio diagnóstico [1], agora enfrentava um desafio clássico: a falta de confiança clínica.
-
-Muitos médicos destacaram que o sistema poderia ser mais eficiente se oferecesse marcações visuais na radiografia, bem como justificativas textuais que explicassem o raciocínio da IA. Esse tipo de recurso transformaria o número em informação útil, aumentaria a transparência e reduziria a insegurança no uso do sistema [9].
+Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora afirme que está tudo certo, sua voz carrega uma leve hesitação, deixando transparecer a confusão gerada pela divergência com a máquina [3][8].
