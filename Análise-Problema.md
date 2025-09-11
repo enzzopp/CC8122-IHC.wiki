@@ -2,7 +2,7 @@
 
 ## Diagnóstico de Pneumonia com laudo automatizado duvidoso
 
-Marcos Boteiro, médico radiologista, recebe a imagem de uma radiografia de tórax acompanhada de um laudo gerado por um sistema de inteligência artificial. O relatório aponta alta probabilidade de pneumonia, embora a radiografia lhe pareça absolutamente normal. No entanto, Marcos percebe que o sistema não oferece qualquer explicação para essa conclusão — não indica quais regiões da imagem foram analisadas, que padrões identificou ou como chegou ao resultado. A única saída apresentada é: Diagnóstico: Positivo para pneumonia com confiança de 91,7%.
+Marcos Boteiro, médico radiologista, recebe a imagem de uma radiografia de tórax acompanhada de um laudo gerado por um sistema de inteligência artificial. O relatório aponta alta probabilidade de pneumonia, embora a radiografia lhe pareça absolutamente normal. No entanto, Marcos percebe que o sistema não oferece qualquer explicação para essa conclusão, não indica quais regiões da imagem foram analisadas, que padrões identificou ou como chegou ao resultado. A única saída apresentada é: Diagnóstico: Positivo para pneumonia com confiança de 91,7%.
 Diante disso, Marcos se vê em um dilema: deve confiar em um sistema que não justifica seu diagnóstico? E, em caso de erro, quem assumiria a responsabilidade? Após alguns minutos de reflexão, decide seguir a própria experiência. Desconsidera o resultado automático e registra seu parecer: exame sem alterações significativas, paciente sem sinais evidentes de pneumonia.
 Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora afirme que está tudo certo, sua voz carrega uma leve hesitação, deixando transparecer a insegurança gerada pela divergência com a máquina.
 
