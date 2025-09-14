@@ -3,6 +3,7 @@
 ## Persona Primária 🩺
 
 **Dr. Marcos Boteiro, radiologista – “não confio em números sozinhos, preciso ver as evidências”**  
+<img src="https://github.com/user-attachments/assets/dc4ee750-5eac-4d86-984c-6ec61874af8e" width="400" />
 
 Marcos Boteiro, de 42 anos, é médico radiologista há mais de 15 anos. Trabalha em um hospital de médio porte e também presta serviços em uma clínica particular. Durante seu dia, analisa dezenas de radiografias de tórax, muitas vezes em plantões longos e sob pressão para emitir laudos rápidos e precisos. Seu histórico de carreira é marcado por constante contato com novas tecnologias, mas ele mantém uma postura crítica: só adota algo quando entende exatamente como funciona.  
 
@@ -15,6 +16,7 @@ Seu objetivo é reduzir o tempo de análise de cada exame sem abrir mão da segu
 ## Persona Secundária 👨‍👩‍👧
 
 **João Ferreira, paciente – “fico mais tranquilo quando consigo ver o que o médico mostra”**  
+<img src="https://github.com/user-attachments/assets/fd480b21-6629-44bc-912c-0fc0b49bbf51" width="400" />
 
 João Ferreira, de 56 anos, trabalha como bancário e é pai de duas filhas. Ele não tem nenhum conhecimento técnico em medicina ou em inteligência artificial, mas se preocupa bastante com sua saúde e gosta de entender o que acontece quando faz exames.  
 
@@ -31,6 +33,7 @@ Para João, não importa saber que existe um sistema de inteligência artificial
 ## Persona Extrema 🏥
 
 **Augusto Carrara, gestor hospitalar – “se não for confiável e eficiente, não entra no hospital”**  
+<img src="https://github.com/user-attachments/assets/65a2c9bd-6260-4ba7-b1ee-94ab11ec7389e" width="400" />
 
 Augusto Carrara, de 57 anos, é administrador formado em gestão hospitalar e atua como diretor operacional em um hospital privado de grande porte. Não possui formação médica, mas é o responsável por aprovar novas tecnologias, analisando custos, benefícios e impactos no fluxo de trabalho da equipe clínica.  
 
