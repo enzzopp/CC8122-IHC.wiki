@@ -8,25 +8,25 @@ Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora 
 
 # Questões de Refinamento 🤔
 
-1. Qual é a principal utilidade de um diagnóstico fornecido por um sistema de inteligência artificial?
+1. Qual é a principal utilidade de um diagnóstico fornecido por um sistema de inteligência artificial? (objetivo)
 
-2. O sistema conseguiu atingir o resultado esperado?
+2. O sistema conseguiu atingir o resultado esperado? (avaliação)
 
-3. Quais são os efeitos colaterias causados no médico pela utilização do sistema?
+3. Quais são os efeitos colaterias causados no médico pela utilização do sistema? (ação)
 
-4. Em qual etapa do processo clínico o sistema de IA é inserido?
+4. Em qual etapa do processo clínico o sistema de IA é inserido? (planejamento)
 
-5. Há algum tipo de pressão que possa influenciar a análise realizada?
+5. Há algum tipo de pressão que possa influenciar a análise realizada? (ambiente)
 
-6. Como é o ambiente externo a esse cenário?
+6. Como é o ambiente externo a esse cenário? (ambiente)
 
-7. Quais são as principais dificuldades ou queixas relatadas pelo médico em relação ao uso do sistema?
+7. Quais são as principais dificuldades ou queixas relatadas pelo médico em relação ao uso do sistema? (atores)
 
-8. Quem são os beneficiados diretos e indiretos com a utilização do sistema inteligente?
+8. Quem são os beneficiados diretos e indiretos com a utilização do sistema inteligente? (atores)
 
-9. Em quais pontos do processo o resultado gerado pelo sistema poderia ser mais eficiente?
+9. Em quais pontos do processo o resultado gerado pelo sistema poderia ser mais eficiente? (avaliação)
 
-10. Quais as consequências caso o sistema apresente um erro de diagnóstico?
+10. Quais as consequências caso o sistema apresente um erro de diagnóstico? (avaliação)
 
 # Cenário após Refinamento
 
