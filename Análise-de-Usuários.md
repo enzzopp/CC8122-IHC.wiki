@@ -26,7 +26,9 @@ Seu maior objetivo é **entender de forma simples o que acontece com sua saúde*
 
 João se frustra quando recebe diagnósticos apresentados apenas em texto, sem nenhuma explicação visual. Para ele, é essencial enxergar as regiões destacadas na radiografia, mesmo sem compreender profundamente. Assim, sente que pode confiar mais no médico e no tratamento proposto.  
 
-Para João, não importa saber que existe um sistema de inteligência artificial por trás. O que importa é sentir que há **transparência e clareza** na forma como o diagnóstico é explicado pelo médico.  
+Para João, não importa saber que existe um sistema de inteligência artificial por trás. O que importa é sentir que há **transparência e clareza** na forma como o diagnóstico é explicado pelo médico. 
+
+João não costuma interagir diretamente com sistemas médicos complexos, mas está familiarizado com o uso básico de aplicativos no celular, como WhatsApp e internet banking. Quando acessa exames online, prefere interfaces simples, com imagens fáceis de visualizar e legendas claras. Mesmo sem entender termos técnicos, sente-se mais confiante quando vê a radiografia acompanhada de destaques visuais — como setas, cores ou áreas marcadas — que ajudem a localizar o problema apontado. Embora não exija interações complexas, João valoriza plataformas que reforcem a confiança e a compreensão, desde que não o sobrecarreguem com informações difíceis ou telas poluídas.
 
 ---
 
@@ -44,6 +46,8 @@ Augusto valoriza dados objetivos: quer ver relatórios claros de desempenho, ind
 Seu maior objetivo é implementar ferramentas inovadoras que tragam **diferencial competitivo** ao hospital, mas que também sejam **éticas, transparentes e juridicamente seguras**. Ele se frustra quando fornecedores tecnológicos apresentam soluções não transparentes, difíceis de integrar com os processos já existentes ou que não têm aceitação por parte dos médicos.  
 
 Para Augusto, uma IA só será adotada se for **clara, confiável e integrável** ao ecossistema hospitalar.  
+
+Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma participar de apresentações e testes de novas plataformas. Em ambientes de interface tecnológica, valoriza dashboards gerenciais com métricas claras, gráficos de desempenho e indicadores visuais objetivos. Prefere soluções que transmitam confiabilidade e profissionalismo desde o layout: telas limpas, navegação fluida, relatórios exportáveis e painéis que comuniquem rapidamente se a solução está gerando valor. Tem baixa tolerância a interfaces confusas, excesso de jargões técnicos ou protótipos que não demonstrem maturidade.
 
 ---
 
