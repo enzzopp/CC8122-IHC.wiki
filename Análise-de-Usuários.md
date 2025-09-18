@@ -95,6 +95,7 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 - Quer segurança e clareza sobre sua saúde.  
 - Fica ansioso com termos médicos complicados.  
 - Se sente mais confiante quando entende visualmente.  
+- Prefere plataformas simples e diretas, que reforcem a confiança no que está sendo mostrado.
 
 **O que ouve?**  
 - Médicos usando linguagem técnica.  
@@ -102,25 +103,32 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 - Notícias sobre erro no diagnóstico cometido por sistemas de IA.  
 
 **O que vê?**  
-- Radiografias mostradas pelo médico sem marcações e/ou rabiscos.   
+- Radiografias mostradas pelo médico sem marcações e/ou rabiscos.  
 - Relatórios médicos, geralmente cheios de termos técnicos.  
+- Telas de laudo ou sistema com excesso de informação ou linguagem difícil.
 
 **O que fala e faz?**  
 - Pergunta: “Onde está o problema?”  
 - Busca explicações claras e diretas do médico.  
 - Compartilha suas preocupações com familiares.  
+- Acessa o exame pelo celular, mas evita navegar quando a interface é confusa ou poluída.  
 
 **Dores**  
 - Receber laudos frios, só em texto.  
 - Não entender o vocabulário médico.  
 - Ficar inseguro por não visualizar o diagnóstico.  
+- Frustração com interfaces que não ajudam a entender ou visualizar o problema.
 
 **Necessidades**  
 - Ver a área do exame que justifica o diagnóstico.  
 - Explicação simples, em linguagem acessível e visual.  
 - Sentir clareza e transparência na comunicação do médico.  
+- Visualização da imagem com marcações claras e organização que facilite a compreensão.
+
 
 ---
+
+## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
 
 ## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
 
@@ -128,6 +136,7 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 - Preocupado com custos, eficiência e reputação do hospital.  
 - Cautela em investir em sistemas pouco confiáveis.  
 - Busca diferenciais competitivos no mercado.  
+- Valoriza interfaces que comuniquem profissionalismo e clareza de resultados.
 
 **O que ouve?**  
 - Demandas de médicos pedindo ferramentas mais transparentes.  
@@ -138,21 +147,26 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 - Relatórios de produtividade e eficiência do hospital.  
 - Sistemas que nem sempre se integram ao processo hospitalar.  
 - Resistência dos médicos em adotar soluções de IA.  
+- Propostas com interfaces pouco maduras ou visualmente amadoras, que geram desconfiança.  
 
 **O que fala e faz?**  
 - Pergunta: “Vale a pena investir? O que muda na prática?”  
 - Cobra resultados objetivos em relatórios.  
 - Exige segurança jurídica e técnica antes de aprovar a tecnologia.  
+- Avalia soluções com base na clareza dos dashboards e facilidade de interpretação das métricas.  
 
 **Dores**  
 - Soluções caras sem comprovação de eficácia.  
 - Falta de integração entre sistemas.  
 - Resistência da equipe médica à adoção de ferramentas com IA.  
+- Frustração com interfaces confusas, sem foco na entrega de valor mensurável.  
 
 **Necessidades**  
 - Dados objetivos (relatórios, métricas de eficiência).  
 - Sistemas transparentes e confiáveis.  
 - Garantia de segurança ética e jurídica.  
+- Painéis gerenciais com visualização clara dos impactos, facilidade de exportar dados e apresentação profissional.
+
 
 # Contexto de Uso
 
