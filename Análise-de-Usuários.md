@@ -130,8 +130,6 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 
 ## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
 
-## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
-
 **O que pensa e sente?**  
 - Preocupado com custos, eficiência e reputação do hospital.  
 - Cautela em investir em sistemas pouco confiáveis.  
