@@ -18,7 +18,6 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 | **3.2 Mostrar resultados da classificação (Normal/Pneumonia + %)** | Problema: percentual pode ser interpretado como certeza absoluta. | Inserir aviso: **“valor estimado pelo sistema, apenas apoio ao diagnóstico”**. |
 | **3.3 Exibir texto descritivo da análise (legenda)** | Problema: texto pode soar técnico demais. | Usar frases simples, evitando termos médicos. |
 
-
 ## 🔹GOMS
 
 ### **GOAL 0:** Realizar análise de radiografia
@@ -58,4 +57,7 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ---
 
+## 🔹CTT
+
+<img width="1542" height="551" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/dbcc3df6-a9ef-402e-b192-304a773c572a" />
 
