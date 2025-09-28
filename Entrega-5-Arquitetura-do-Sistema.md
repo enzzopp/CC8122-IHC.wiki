@@ -21,4 +21,41 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ## 🔹GOMS
 
+### **GOAL 0:** Realizar análise de radiografia
+
+---
+
+### GOAL 1: Coletar radiografia do usuário  
+
+**METHOD 1.A:** Upload da imagem  
+*(SEL.RULE: o usuário possui a radiografia salva no computador ou dispositivo)*  
+
+- **OP.1.A.1:** clicar no botão/campo de upload  
+- **OP.1.A.2:** selecionar o arquivo da radiografia no explorador do dispositivo  
+- **OP.1.A.3:** confirmar o envio da imagem  
+- **OP.1.A.4:** marcar aceite dos termos de uso  
+- **OP.1.A.5:** verificar se a imagem foi anexada corretamente  
+
+---
+
+### GOAL 2: Processar imagem enviada pelo usuário  
+
+- **OP.2.A.1:** sistema recebe a imagem  
+- **OP.2.A.2:** IA aplica classificação (Normal / Pneumonia)  
+- **OP.2.A.3:** IA gera mapa de calor explicativo (XAI)  
+- **OP.2.A.4:** sistema prepara saída para exibição  
+
+---
+
+### GOAL 3: Exibir resultados da análise  
+
+**METHOD 3.A:** Apresentação visual + textual  
+*(SEL.RULE: usuário precisa ver tanto a radiografia original quanto a explicação visual)*  
+
+- **OP.3.A.1:** exibir radiografia original e mapa de calor lado a lado  
+- **OP.3.A.2:** mostrar resultado da classificação (Normal/Pneumonia + %)  
+- **OP.3.A.3:** exibir legenda textual explicando cores e probabilidade em linguagem simples  
+
+---
+
 
