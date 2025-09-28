@@ -1,7 +1,6 @@
 # Realizar Análise da Radiografia
 
-Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upload, onde pode selecionar e enviar a imagem radiográfica. O sistema processa automaticamente o arquivo e retorna o resultado de forma clara e interpretável: duas imagens são exibidas lado a lado, sendo a radiografia original e o respectivo mapa de calor gerado pela IA. Abaixo das imagens, é apresentada uma legenda textual em linguagem simples, que explica as cores do mapa de calor e descreve a probabilidade associada à classificação (Normal ou Pneumonia). Além disso, são disponibilizados botões de ação que permitem realizar uma nova análise ou retornar à página inicial.
-
+Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upload, onde pode selecionar e enviar a imagem radiográfica. O sistema processa automaticamente o arquivo e retorna o resultado de forma clara e interpretável: duas imagens são exibidas lado a lado, sendo a radiografia original e o respectivo mapa de calor gerado pela IA. Abaixo das imagens, é apresentada uma legenda textual em linguagem simples, que explica as cores do mapa de calor e descreve a probabilidade associada à classificação (Normal ou Pneumonia).
 ## 🔹Análise Hierárquica de Tarefas (HTA)
 
 <img width="1066" height="370" alt="HTA drawio (1)" src="https://github.com/user-attachments/assets/fb35c4fb-f399-4656-b577-0c949998c94f" />
