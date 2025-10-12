@@ -26,7 +26,7 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ### GOAL 1: Coletar radiografia do usuário  
 
-**METHOD 1.A:** Upload da manual
+**METHOD 1.A:** Upload da manual                        
 *(SEL.RULE: o usuário prefere selecionar uma imagem do dispositivo manualmente)*  
 
 - **OP.1.A.1:** clicar no botão/campo de upload  
@@ -35,7 +35,7 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 - **OP.1.A.4:** marcar aceite dos termos de uso  
 - **OP.1.A.5:** verificar se a imagem foi anexada corretamente 
 
-**METHOD 1.B:** Upload arrastar e soltar
+**METHOD 1.B:** Upload arrastar e soltar                  
 *(SEL.RULE: o usuário prefere usar drag & drop)*  
 
 - **OP.1.A.1:** abrir o explorador de arquivos do dispositivo  
@@ -57,7 +57,7 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ### GOAL 3: Exibir resultados da análise  
 
-**METHOD 3.A:** Apresentação visual 
+**METHOD 3.A:** Apresentação visual                    
 *(SEL.RULE: usuário quer ver a comparação das imagens e o resultado sem texto explicativo)*  
 
 - **OP.3.A.1:** exibir radiografia original e mapa de calor lado a lado  
