@@ -26,11 +26,20 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ### GOAL 1: Coletar radiografia do usuário  
 
-**METHOD 1.A:** Upload da imagem  
-*(SEL.RULE: o usuário possui a radiografia salva no computador ou dispositivo)*  
+**METHOD 1.A:** Upload da manual
+*(SEL.RULE: o usuário prefere selecionar uma imagem do dispositivo manualmente)*  
 
 - **OP.1.A.1:** clicar no botão/campo de upload  
 - **OP.1.A.2:** selecionar o arquivo da radiografia no explorador do dispositivo  
+- **OP.1.A.3:** confirmar o envio da imagem  
+- **OP.1.A.4:** marcar aceite dos termos de uso  
+- **OP.1.A.5:** verificar se a imagem foi anexada corretamente 
+
+**METHOD 1.B:** Upload arrastar e soltar
+*(SEL.RULE: o usuário prefere usar drag & drop)*  
+
+- **OP.1.A.1:** abrir o explorador de arquivos do dispositivo  
+- **OP.1.A.2:** arrastar o arquivo da radiografia para o campo de upload
 - **OP.1.A.3:** confirmar o envio da imagem  
 - **OP.1.A.4:** marcar aceite dos termos de uso  
 - **OP.1.A.5:** verificar se a imagem foi anexada corretamente  
@@ -48,8 +57,14 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ### GOAL 3: Exibir resultados da análise  
 
-**METHOD 3.A:** Apresentação visual + textual  
-*(SEL.RULE: usuário precisa ver tanto a radiografia original quanto a explicação visual)*  
+**METHOD 3.A:** Apresentação visual 
+*(SEL.RULE: usuário quer ver a comparação das imagens e o resultado sem texto explicativo)*  
+
+- **OP.3.A.1:** exibir radiografia original e mapa de calor lado a lado  
+- **OP.3.A.2:** mostrar resultado da classificação (Normal/Pneumonia + %) 
+
+**METHOD 3.B:** Apresentação visual + textual  
+*(SEL.RULE: usuário quer ver a comparação das imagens e o resultado com texto explicativo)*  
 
 - **OP.3.A.1:** exibir radiografia original e mapa de calor lado a lado  
 - **OP.3.A.2:** mostrar resultado da classificação (Normal/Pneumonia + %)  
