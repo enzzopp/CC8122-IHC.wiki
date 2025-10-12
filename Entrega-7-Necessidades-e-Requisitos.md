@@ -19,16 +19,11 @@ Além dos usuários finais, é importante coletar dados de **gestores e tomadore
 
 ## ⚖️ 2) Aspectos Éticos
 
-Sim, o projeto **deve considerar aspectos éticos**, pois envolve o uso de **imagens médicas** e **interação com profissionais da saúde**.
+Sim, o projeto **deve considerar aspectos éticos**. Na coleta de dados para o desenvolvimento do sistema **XAI4MED**, devem-se observar rigorosamente os princípios éticos que envolvem pesquisas com participantes humanos. É necessário **explicar claramente os objetivos da pesquisa** aos envolvidos, garantindo **transparência** quanto à finalidade do estudo.  
 
-De acordo com os princípios da **Resolução nº 196/96 do Conselho Nacional de Saúde**, os principais pontos éticos aplicáveis são:
+Deve-se **assegurar a confidencialidade e a privacidade** dos dados brutos coletados, preservando o **anonimato** nas informações divulgadas. Qualquer gravação de áudio, imagem ou relato deve ser realizada apenas com **autorização expressa** dos participantes.  
 
-- **Princípio da autonomia:** participação voluntária, com consentimento livre e esclarecido de todos os profissionais consultados.  
-- **Princípio da beneficência:** garantir que o sistema gere benefícios ao fornecer explicações visuais claras, sem riscos clínicos.  
-- **Princípio da não maleficência:** assegurar que os resultados não sejam utilizados para fins diagnósticos reais sem supervisão médica, evitando interpretações incorretas.  
-- **Princípio da justiça e equidade:** assegurar que os dados utilizados sejam públicos (como os do *Kaggle Chest X-Ray Dataset*) e anonimizados, sem expor pacientes.  
-
-Além disso, o projeto respeita a **privacidade e confidencialidade** dos dados, não coleta informações pessoais dos usuários e mantém o propósito estritamente acadêmico, voltado à pesquisa e ensino.
+A participação precisa ocorrer mediante **consentimento livre e esclarecido**, preferencialmente formalizado por termo de autorização, garantindo que os participantes compreendam o propósito da pesquisa e tenham **liberdade para recusar ou desistir** a qualquer momento. Essas práticas asseguram o cumprimento dos princípios de **autonomia**, **beneficência** e **não maleficência**, conforme orienta a **Resolução nº 196/96 do Conselho Nacional de Saúde**.
 
 ---
 
