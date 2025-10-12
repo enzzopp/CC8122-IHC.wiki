@@ -15,7 +15,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema-2) (Gabriel Destro)
 - [x] [Entrega 5 - Arquitetura do Sistema](./Entrega-5-Arquitetura-do-Sistema)  
 - [x] [Entrega 6 - Prototipação em Papel](./Entrega-6-Prototipacao-em-Papel)  
-- [ ] [Entrega 7 - Implementação Parcial](./Entrega-7-Implementacao-Parcial)  
+- [x] [Entrega 7 - Necessidades e Requisitos de IHC](./Entrega-7-Necessidades-e-Requisitos)  
 - [ ] [Entrega 8 - Testes de Usabilidade](./Entrega-8-Testes-de-Usabilidade)  
 - [ ] [Entrega 9 - Refino do Sistema](./Entrega-9-Refino-do-Sistema)  
 - [ ] [Entrega 10 - Testes Finais](./Entrega-10-Testes-Finais)  
