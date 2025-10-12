@@ -38,11 +38,11 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 **METHOD 1.B:** Upload arrastar e soltar                  
 *(SEL.RULE: o usuário prefere usar drag & drop)*  
 
-- **OP.1.A.1:** abrir o explorador de arquivos do dispositivo  
-- **OP.1.A.2:** arrastar o arquivo da radiografia para o campo de upload
-- **OP.1.A.3:** confirmar o envio da imagem  
-- **OP.1.A.4:** marcar aceite dos termos de uso  
-- **OP.1.A.5:** verificar se a imagem foi anexada corretamente  
+- **OP.1.B.1:** abrir o explorador de arquivos do dispositivo  
+- **OP.1.B.2:** arrastar o arquivo da radiografia para o campo de upload
+- **OP.1.B.3:** confirmar o envio da imagem  
+- **OP.1.B.4:** marcar aceite dos termos de uso  
+- **OP.1.B.5:** verificar se a imagem foi anexada corretamente  
 
 ---
 
@@ -66,9 +66,9 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 **METHOD 3.B:** Apresentação visual + textual  
 *(SEL.RULE: usuário quer ver a comparação das imagens e o resultado com texto explicativo)*  
 
-- **OP.3.A.1:** exibir radiografia original e mapa de calor lado a lado  
-- **OP.3.A.2:** mostrar resultado da classificação (Normal/Pneumonia + %)  
-- **OP.3.A.3:** exibir legenda textual explicando cores e probabilidade em linguagem simples  
+- **OP.3.B.1:** exibir radiografia original e mapa de calor lado a lado  
+- **OP.3.B.2:** mostrar resultado da classificação (Normal/Pneumonia + %)  
+- **OP.3.B.3:** exibir legenda textual explicando cores e probabilidade em linguagem simples  
 
 ---
 
