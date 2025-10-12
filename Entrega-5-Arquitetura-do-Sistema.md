@@ -59,5 +59,4 @@ Após clicar no botão **Acessar**, o usuário é direcionado para a tela de upl
 
 ## 🔹CTT
 
-<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/706b7e48-b72f-47fb-9e01-ef63d1d0969d" />
-
+<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/ad87a292-912a-46e2-86f0-300176779bb5" />
