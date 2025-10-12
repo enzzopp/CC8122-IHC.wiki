@@ -14,3 +14,9 @@ As telas representam as seguintes etapas:
 <img  height="500" alt="" src="https://github.com/user-attachments/assets/1442b8a7-64de-403d-89e6-9efc7d55b9d4" />
 
 <img height="500" alt="" src="https://github.com/user-attachments/assets/03ed7303-7dc7-4a24-a429-ddfed55e1ba3" />
+
+## ✏️ Resultado da Simulação
+
+Durante o teste com a prototipação em papel do XAI4MED, o usuário compreendeu facilmente o fluxo do sistema e o considerou simples e intuitivo. O botão “Acessar” foi identificado sem dificuldade, e o processo de upload da imagem foi bem recebido, com menção ao campo visual de “arraste e solte”.
+
+Houve leve confusão sobre a necessidade de clicar em “Enviar imagem” após selecionar o arquivo, e o botão “Gerar texto descritivo” poderia deixar mais claro que a explicação é opcional. No geral, o protótipo foi avaliado como funcional e fácil de entender, com apenas ajustes pontuais de clareza.
