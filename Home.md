@@ -14,7 +14,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema) (Enzo Pacheco)
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema-2) (Gabriel Destro)
 - [x] [Entrega 5 - Arquitetura do Sistema](./Entrega-5-Arquitetura-do-Sistema)  
-- [ ] [Entrega 6 - Design da Interface](./Entrega-6-Design-da-Interface)  
+- [x] [Entrega 6 - Prototipação em Papel](./Entrega-6-Prototipacao-em-Papel)  
 - [ ] [Entrega 7 - Implementação Parcial](./Entrega-7-Implementacao-Parcial)  
 - [ ] [Entrega 8 - Testes de Usabilidade](./Entrega-8-Testes-de-Usabilidade)  
 - [ ] [Entrega 9 - Refino do Sistema](./Entrega-9-Refino-do-Sistema)  
