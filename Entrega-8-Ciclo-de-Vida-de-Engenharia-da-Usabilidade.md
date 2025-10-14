@@ -1,3 +1,12 @@
+## 📌 Características da Plataforma
+
+| Característica | Descrição |
+| :---- | :---- |
+| Descrição do Software | O sistema XAI4MED adota uma arquitetura cliente-servidor, na qual o frontend, desenvolvido em HTML, CSS e JavaScript, é responsável pela interface interativa e responsiva, enquanto o backend, em Python (Flask), realiza o processamento das imagens e a comunicação com o modelo de Inteligência Artificial. O modelo, baseado na rede VGG16, executa a classificação das radiografias e gera explicações visuais interpretáveis. A comunicação entre as camadas ocorre via API REST, garantindo desempenho, modularidade e fácil integração com outros sistemas. |
+| Descrição do Hardware | O sistema XAI4MED é executado em plataforma web, podendo ser acessado por computadores, tablets ou smartphones com navegador e conexão à internet, sem necessidade de hardware dedicado. |
+| LISTA DE Capacidades da Plataforma |  |
+| LISTA DE Restrições da Plataforma |  |
+
 ## ⭐ Princípios Gerais do Projeto
   
 | Nome | Descrição | Link |
