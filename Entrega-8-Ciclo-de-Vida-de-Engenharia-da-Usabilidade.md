@@ -13,6 +13,7 @@
 | **Minimizar a dependência de suporte ou treinamento** | O sistema deve ser autoexplicativo, permitindo que médicos e gestores o utilizem sem instruções adicionais, apenas pela clareza da interface. |
 | **Permitir interpretação rápida do resultado** | A disposição lado a lado das imagens e a presença da legenda textual devem permitir que o diagnóstico assistido seja compreendido em poucos segundos. |
 
+---
 
 > Quantitativas
 
