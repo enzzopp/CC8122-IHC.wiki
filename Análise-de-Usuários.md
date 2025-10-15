@@ -32,7 +32,7 @@ João não costuma interagir diretamente com sistemas médicos complexos, mas es
 
 ---
 
-## Persona Extrema 🏥
+## Persona Extrema (Autor: Gabriel Destro) 🏥
 
 **Augusto Carrara, gestor hospitalar – “se não for confiável e eficiente, não entra no hospital”**  
 <img src="https://github.com/user-attachments/assets/65a2c9bd-6260-4ba7-b1ee-94ab11ec7389e" width="400" />
