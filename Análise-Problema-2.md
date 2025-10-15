@@ -1,4 +1,4 @@
-# Cenário 🏥
+# Cenário (Autor: Gabriel Destro) 🏥
 
 ## Dilema de Aprovação de IA: Confiabilidade vs. Inovação
 
