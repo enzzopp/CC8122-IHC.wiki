@@ -2,10 +2,11 @@
 
 | Característica | Descrição |
 | :---- | :---- |
-| Descrição do Software | O sistema XAI4MED adota uma arquitetura cliente-servidor, na qual o frontend, desenvolvido em HTML, CSS e JavaScript, é responsável pela interface interativa e responsiva, enquanto o backend, em Python (Flask), realiza o processamento das imagens e a comunicação com o modelo de Inteligência Artificial. O modelo, baseado na rede VGG16, executa a classificação das radiografias e gera explicações visuais interpretáveis. A comunicação entre as camadas ocorre via API REST, garantindo desempenho, modularidade e fácil integração com outros sistemas. |
-| Descrição do Hardware | O sistema XAI4MED é executado em plataforma web, podendo ser acessado por computadores, tablets ou smartphones com navegador e conexão à internet, sem necessidade de hardware dedicado. |
-| LISTA DE Capacidades da Plataforma |  |
-| LISTA DE Restrições da Plataforma |  |
+| **Descrição do Software** | O sistema **XAI4MED** adota uma arquitetura cliente-servidor, na qual o **frontend**, desenvolvido em **HTML, CSS e JavaScript**, é responsável pela interface interativa e responsiva, enquanto o **backend**, em **Python (Flask)**, realiza o processamento das imagens e a comunicação com o modelo de Inteligência Artificial. O modelo, baseado na rede **VGG16**, executa a classificação das radiografias e gera explicações visuais interpretáveis. A comunicação entre as camadas ocorre via **API REST**, garantindo desempenho, modularidade e fácil integração com outros sistemas. |
+| **Descrição do Hardware** | O sistema **XAI4MED** é executado em **plataforma web**, podendo ser acessado por **computadores, tablets ou smartphones** com navegador e conexão à internet, sem necessidade de hardware dedicado. |
+| **Lista de Capacidades da Plataforma** | • Permite o **upload de radiografias de tórax** em formatos comuns (JPG, PNG).<br>• Executa **análise automática por IA**, classificando como *Normal* ou *Pneumonia*.<br>• Gera **mapas de calor explicativos (XAI)**, destacando regiões relevantes da imagem.<br>• Exibe **duas imagens lado a lado** (radiografia original e mapa de calor).<br>• Apresenta **texto descritivo interpretativo** em linguagem simples.<br>• Possui **interface responsiva**, acessível via navegador em computadores, tablets e smartphones.<br>• Oferece **feedback visual imediato** durante o carregamento e processamento.<br>• Mantém **baixo tempo de resposta**, adequado ao uso clínico. |
+| **Lista de Restrições da Plataforma** | • Requer **conexão à internet**, pois o processamento é feito em servidor remoto.<br>• Aceita apenas **imagens em formato JPG/PNG**, não suportando DICOM completo.<br>• O sistema **não armazena dados** nem resultados localmente, garantindo privacidade.<br>• Atua apenas como **ferramenta de apoio diagnóstico**, não substituindo o julgamento clínico.<br>• O desempenho depende da **velocidade de rede** e da **capacidade do servidor**. |
+
 
 ## ⭐ Princípios Gerais do Projeto
   
