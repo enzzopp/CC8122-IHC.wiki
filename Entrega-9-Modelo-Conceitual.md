@@ -8,17 +8,17 @@
 
 **Diagnóstico de Pneumonia com auxílio do sistema XAI4MED**
 
-Durante mais um plantão no hospital, Dr. Marcos Boteiro inicia a tarde em sua sala cercado de laudos, luz fria e o som constante do ar-condicionado [6]. No corredor, o ritmo continua intenso: pacientes chegando, técnicos se movimentando e notificações do sistema hospitalar piscando no monitor. Entre as radiografias do dia, uma nova imagem chama sua atenção, trata-se de João Ferreira, 56 anos, paciente com queixas leves e sem histórico grave [5].
+Durante mais um plantão no hospital, Dr. Marcos Boteiro inicia a tarde em sua sala cercado de laudos, luz fria e o som constante do ar-condicionado. No corredor, o ritmo continua intenso: pacientes chegando, técnicos se movimentando e notificações do sistema hospitalar piscando no monitor. Entre as radiografias do dia, uma nova imagem chama sua atenção, trata-se de João Ferreira, 56 anos, paciente com queixas leves e sem histórico grave.
 
-Marcos abre o exame e, à primeira vista, não observa alterações significativas. Nenhum indício claro de pneumonia. Contudo, diferentemente de outras ocasiões, agora o hospital conta com o XAI4MED, um sistema inteligente que promete apoiar o diagnóstico por meio de explicações visuais e textuais compreensíveis [1].
+Marcos abre o exame e, à primeira vista, não observa alterações significativas. Nenhum indício claro de pneumonia. Contudo, diferentemente de outras ocasiões, agora o hospital conta com o XAI4MED, um sistema inteligente que promete apoiar o diagnóstico por meio de explicações visuais e textuais compreensíveis.
 
-Ele acessa a plataforma pelo navegador do computador e realiza o upload da radiografia. O sistema exibe imediatamente uma pré-visualização da imagem e solicita a confirmação do envio junto do aceite dos termos de uso e privacidade. Após clicar em “Confirmar”, a tela muda para um painel com a mensagem “Processando...”, acompanhada de um indicador circular que informa o andamento da análise [5].
+Ele acessa a plataforma pelo navegador do computador e realiza o upload da radiografia. O sistema exibe imediatamente uma pré-visualização da imagem e solicita a confirmação do envio junto do aceite dos termos de uso e privacidade. Após clicar em “Confirmar”, a tela muda para um painel com a mensagem “Processando...”, acompanhada de um indicador circular que informa o andamento da análise.
 
 Em poucos segundos, o resultado surge no monitor:
 
 > “Diagnóstico: Pneumonia – 91,7% de probabilidade.”
 
-Mas, ao contrário do antigo sistema que apenas apresentava o número, o XAI4MED agora fornece a explicação por trás da decisão. Marcos clica em “Ver análise detalhada” e observa duas imagens lado a lado, a radiografia original e um mapa de calor colorido, que deveria indicar as regiões pulmonares mais relevantes para o modelo [4].
+Mas, ao contrário do antigo sistema que apenas apresentava o número, o XAI4MED agora fornece a explicação por trás da decisão. Marcos clica em “Ver análise detalhada” e observa duas imagens lado a lado, a radiografia original e um mapa de calor colorido, que deveria indicar as regiões pulmonares mais relevantes para o modelo.
 
 Entretanto, algo chama sua atenção.
 A mancha vermelha destacada pelo sistema não está sobre os pulmões, mas em uma borda escura da radiografia, fora da área anatômica do paciente. O modelo, por algum motivo, focou em uma região irrelevante, claramente um erro grosseiro de interpretação da IA.
@@ -27,11 +27,11 @@ Intrigado, Marcos aciona o botão “Gerar texto descritivo”, e o sistema exib
 
 > “O modelo identificou padrões compatíveis com pneumonia nas regiões destacadas em amarelo e vermelho.”
 
-Marcos lê atentamente e compara com a radiografia. Percebe que o texto repete a informação do modelo, mas a visualização explicável (Grad-CAM) permite entender que o foco da IA não faz sentido clínico. A interface, antes vista como um simples apoio, revela agora a limitação do modelo, tornando visível aquilo que antes era oculto [3].
+Marcos lê atentamente e compara com a radiografia. Percebe que o texto repete a informação do modelo, mas a visualização explicável (Grad-CAM) permite entender que o foco da IA não faz sentido clínico. A interface, antes vista como um simples apoio, revela agora a limitação do modelo, tornando visível aquilo que antes era oculto.
 
 A clareza dos mapas e o feedback visual do sistema ajudam o médico a descartar o diagnóstico incorreto, reforçando sua confiança na própria análise. Ele compreende que, embora a probabilidade informada seja alta, o raciocínio do modelo está equivocado.
 
-Agora, com o suporte do XAI4MED, o médico revisita a imagem com ainda mais segurança. Decide manter seu parecer: exame sem alterações significativas, paciente sem sinais de pneumonia [7]. Mas, diferentemente de antes, não há hesitação, ele entende o erro do modelo e pode justificá-lo de forma técnica e transparente.
+Agora, com o suporte do XAI4MED, o médico revisita a imagem com ainda mais segurança. Decide manter seu parecer: exame sem alterações significativas, paciente sem sinais de pneumonia. Mas, diferentemente de antes, não há hesitação, ele entende o erro do modelo e pode justificá-lo de forma técnica e transparente.
 
 Ao atender João Ferreira, Marcos explica que o sistema indicou uma suspeita, mas que, ao revisar o resultado, verificou que a IA se confundiu com uma área externa ao pulmão. O paciente ouve com atenção e se sente mais tranquilo ao perceber a clareza do processo.
 
