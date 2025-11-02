@@ -13,10 +13,12 @@
 
 # Design Centrado na Comunicação ✏️  
 
-**Nome do Cenário:** Realizar Análise de Radiografia — Etapa de Upload  
+**Nome do Cenário:** Realizar Análise de Radiografia — Etapas de Upload e Processamento  
 
 | tópico > subtópico (diálogo) | falas e signos |
 | :---- | :---- |
 | Realizar Análise de Radiografia | U: Quero realizar a análise da radiografia que tenho em mãos. <br>D: Tudo bem. Clique no botão “Acessar Sistema” para iniciar. |
-| > Fazer upload da Radiografia | D: Agora selecione a radiografia que deseja analisar. Você pode clicar em “Escolher arquivo” ou simplesmente arrastar a imagem até esta área reservada. <br><br>U: Ok, vou arrastar o arquivo! Pronto, acabei de soltar o arquivo. <br><br>D: Imagem recebida! Aqui está uma pré-visualização da radiografia. Deseja confirmar o envio? <br><br>U: Sim, pode confirmar. <br><br>D: Antes de prosseguir, marque a caixa de aceite dos termos de uso e privacidade para continuar. <br><br>U: Certo, marquei a caixa de aceite. <br><br>D: Termos aceitos! O botão de envio está disponível. <br><br>U: Ok, cliquei no botão "Enviar"! <br><br>D: Envio confirmado. A imagem será processada!|
+| > Fazer upload da Radiografia | D: Agora selecione a radiografia que deseja analisar. Você pode clicar em “Escolher arquivo” ou simplesmente arrastar a imagem até esta área reservada. <br><br>U: Ok, vou arrastar o arquivo! Pronto, acabei de soltar o arquivo. <br><br>D: Imagem recebida! Aqui está uma pré-visualização da radiografia. Deseja confirmar o envio? <br><br>U: Sim, pode confirmar. <br><br>D: Antes de prosseguir, marque a caixa de aceite dos termos de uso e privacidade para continuar. <br><br>U: Certo, marquei a caixa de aceite. <br><br>D: Termos aceitos! Tudo certo — clique em “Enviar” para continuar. <br><br>U: Ok, cliquei no botão “Enviar”! <br><br>D: Envio confirmado. A imagem será processada. |
+| > Processar imagem enviada pelo usuário | D: Processando a imagem enviada... Aguarde por favor... <br><br>U: Ok, estou esperando... <br><br>D: Aplicando modelo de Inteligência Artificial para classificar o exame. <br><br>D: Classificação em andamento: Normal / Pneumonia. <br><br>D: Gerando mapa de calor explicativo da análise. <br><br>D: Preparando visualização dos resultados. Isso pode levar alguns segundos. <br><br>D: Pronto! O processamento foi concluído. |
+
 
