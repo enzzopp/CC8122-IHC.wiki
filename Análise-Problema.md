@@ -1,4 +1,4 @@
-# Cenário 🏥
+# Cenário Análise/Problema 🏥
 
 ## Diagnóstico de Pneumonia com laudo automatizado duvidoso
 
@@ -28,7 +28,7 @@ Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora 
 
 10. Quais as consequências caso o sistema apresente um erro de diagnóstico? (avaliação)
 
-# Cenário após Refinamento
+# Cenário Análise Problema após Refinamento 💎
 
 ## Diagnóstico de Pneumonia com laudo automatizado duvidoso
 
