@@ -37,6 +37,15 @@
 | **Processar Imagem Enviada (P) – Etapa de processamento da radiografia enviada** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
-| Processando imagem | Aplicação | Indica que o sistema recebeu a imagem e iniciou o processamento. | Texto | - | Visível | - |
-| Indicador de carregamento | Convencionais | Ícone animado que mostra andamento da análise. | Ícone animado / spin giratório | - | Visível | - |
-| Status | Aplicação | Exibe o estágio de análise do modelo IA, mantendo usuário informado sobre a etapa atual. | Texto | - | Visível | - |
+| Processando imagem | Aplicação | Indica que o sistema recebeu a imagem e iniciou o processamento. | Texto | - | - | - |
+| Indicador de carregamento | Convencionais | Ícone animado que mostra andamento da análise. | Ícone animado / spin giratório | - | 0% | - |
+| Status | Aplicação | Exibe o estágio de análise do modelo IA, mantendo usuário informado sobre a etapa atual. | Texto | - | - | - |
+
+| **Resultados da Análise (R) – Etapa de exibição e interpretação dos resultados dados pelo sistema** |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
+| classificação | Aplicação | Exibe o diagnóstico automatizado e a probabilidade calculada. | Texto | - | - | - |
+| radiografia original | Aplicação | Exibe a imagem enviada pelo usuário, acompanhada pelo título "Original". | Imagem + texto | - | - | - |
+| mapa de calor explicativo | Aplicação | Exibe a imagem gerada pelo sistema, acompanhada pelo título "Grad-CAM" | Imagem + texto  | - | | - | | - |
+| descrição textual | Aplicação | Permite ao usuário visualizar a descrição explicativa das regiões destacadas (legenda). | Botão | - | - | - |
+
