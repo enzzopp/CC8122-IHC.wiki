@@ -27,9 +27,16 @@
 | **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
-| Área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
-| Escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
-| Pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
-| Termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
-| Aceite dos termos | Convencionais | Confirma a leitura e o aceite dos termos. | Checkbox | - | Desmarcado | PA: impede aceite sem leitura dos termos. |
-| Enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
+| área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
+| escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
+| pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
+| termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
+| aceite dos termos | Convencionais | Confirma a leitura e o aceite dos termos. | Checkbox | - | Desmarcado | PA: impede aceite sem leitura dos termos. |
+| enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
+
+| **Processar Imagem Enviada (P) – Etapa de processamento da radiografia enviada** |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
+| Processando imagem | Aplicação | Indica que o sistema recebeu a imagem e iniciou o processamento. | Texto | - | Visível | - |
+| Indicador de carregamento | Convencionais | Ícone animado que mostra andamento da análise. | Ícone animado / spin giratório | - | Visível | - |
+| Status | Aplicação | Exibe o estágio de análise do modelo IA, mantendo usuário informado sobre a etapa atual. | Texto | - | Visível | - |
