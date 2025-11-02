@@ -34,7 +34,7 @@ Em seguida, chama o paciente, João Ferreira, e lhe explica o resultado. Embora 
 
 Durante um plantão rotineiro, Dr. Marcos Boteiro inicia mais uma tarde diante do seu monitor, entre laudos e radiografias de tórax. No corredor ao lado da sala, o ambiente é típico de um hospital em movimento: choro de crianças, macas indo e vindo, pacientes ansiosos aguardando atendimento. O zumbido contínuo do ar-condicionado preenche o fundo sonoro da sala [6].
 
-Após horas de trabalho ininterrupto, já cansado e diante de um hospital cheio, com grande demanda de exames a analisar, ele recebe mais um exame [5]. Encaminhado pelo setor de Raios-X, trata-se de uma radiografia de João Ferreira, 56 anos, paciente com queixas leves e quadro aparentemente comum. Marcos examina a radiografia com a atenção de sempre — o mesmo olhar treinado que desenvolveu ao longo de mais de 15 anos de experiência. Nada de anormal salta aos olhos. Nenhum sinal clássico de pneumonia.
+Após horas de trabalho ininterrupto, já cansado e diante de um hospital cheio, com grande demanda de exames a analisar, ele recebe mais um exame [5]. Encaminhado pelo setor de Raios-X, trata-se de uma radiografia de João Ferreira, 56 anos, paciente com queixas leves e quadro aparentemente comum. Marcos examina a radiografia com a atenção de sempre, o mesmo olhar treinado que desenvolveu ao longo de mais de 15 anos de experiência. Nada de anormal salta aos olhos. Nenhum sinal clássico de pneumonia.
 
 Como de praxe, o exame é automaticamente enviado ao sistema de inteligência artificial integrado recentemente ao setor de radiologia [4]. Após alguns segundos de processamento, o resultado aparece junto da imagem: Diagnóstico: Positivo para pneumonia com confiança de 91,7%. E nada mais além disso.
 
