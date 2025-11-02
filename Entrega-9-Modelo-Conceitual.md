@@ -15,7 +15,9 @@ Marcos abre o exame e, à primeira vista, não observa alterações significativ
 Ele acessa a plataforma pelo navegador do computador e realiza o upload da radiografia. O sistema exibe imediatamente uma pré-visualização da imagem e solicita a confirmação do envio junto do aceite dos termos de uso e privacidade. Após clicar em “Confirmar”, a tela muda para um painel com a mensagem “Processando...”, acompanhada de um indicador circular que informa o andamento da análise [5].
 
 Em poucos segundos, o resultado surge no monitor:
+
 > “Diagnóstico: Pneumonia – 91,7% de probabilidade.”
+
 Mas, ao contrário do antigo sistema que apenas apresentava o número, o XAI4MED agora fornece a explicação por trás da decisão. Marcos clica em “Ver análise detalhada” e observa duas imagens lado a lado — a radiografia original e um mapa de calor colorido, que deveria indicar as regiões pulmonares mais relevantes para o modelo [4].
 
 Entretanto, algo chama sua atenção.
@@ -23,7 +25,7 @@ A mancha vermelha destacada pelo sistema não está sobre os pulmões, mas em um
 
 Intrigado, Marcos aciona o botão “Gerar texto descritivo”, e o sistema exibe uma explicação simples:
 
-“O modelo identificou padrões compatíveis com pneumonia nas regiões destacadas em amarelo e vermelho.”
+> “O modelo identificou padrões compatíveis com pneumonia nas regiões destacadas em amarelo e vermelho.”
 
 Marcos lê atentamente e compara com a radiografia. Percebe que o texto repete a informação do modelo, mas a visualização explicável (Grad-CAM) permite entender que o foco da IA não faz sentido clínico. A interface, antes vista como um simples apoio, revela agora a limitação do modelo, tornando visível aquilo que antes era oculto [3].
 
