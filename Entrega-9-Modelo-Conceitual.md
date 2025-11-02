@@ -34,6 +34,8 @@
 
 | Pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
 
-| Aceite dos termos | Convencionais | Deve ser marcado antes de habilitar o envio; link para termo de privacidade. | Checkbox + link de texto | Envio bloqueado se não marcado. | Desmarcado | PA — impede envio sem consentimento. |
+| Termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | Envio bloqueado se não marcado. | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
 
-| Botão “Enviar” (estado) | Sistema (D) | Botão inativo até que o arquivo e o aceite sejam confirmados; ativa após validação. | Botão com estados (inativo/ativo) | Ativação condicional (arquivo + aceite). | Inativo (cinza). | PA + AL — evita envio incorreto e confirma intenção. |
+| Aceite dos termos | Convencionais | Deve ser marcado para liberar o envio da imagem. | Checkbox | - | Desmarcado | PA: impede envio sem consentimento com os termos. |
+
+| Enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
