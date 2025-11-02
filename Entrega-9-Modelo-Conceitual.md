@@ -22,4 +22,18 @@
 | > Processar imagem enviada pelo usuário | D: **Processando a imagem enviada**... Aguarde por favor. <br><br>U: Ok, estou esperando. <br><br>D: Aplicando modelo de Inteligência Artificial para classificar o exame. <br><br>D: Classificação em andamento: Normal / Pneumonia. <br><br>D: Gerando mapa de calor explicativo da análise. <br><br>D: Preparando visualização dos resultados. Isso pode levar alguns segundos. <br><br>D: Pronto! O processamento foi concluído. |
 | > Exibir resultados da análise | D: Aqui estão os **resultados da análise**. À esquerda, a radiografia **original**; à direita, o **mapa de calor** gerado pela IA. <br><br>D: O modelo classificou o exame como **“Pneumonia — 91,7% de probabilidade”**. <br><br>D: Deseja visualizar também uma **descrição textual** explicando as áreas destacadas? <br><br>U: Sim, quero ver a explicação para entender melhor o resultado. <br><br>D: Certo. As áreas em vermelho indicam regiões de maior atenção e as amarelas mostram áreas secundárias. <br><br>U: Agora ficou claro. As manchas estão próximas ao limite da imagem, é um erro do modelo. |
 
+# Esquema Conceitual de Signos 👁️  
 
+| **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
+
+| Área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
+
+| Escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
+
+| Pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
+
+| Aceite dos termos | Convencionais | Deve ser marcado antes de habilitar o envio; link para termo de privacidade. | Checkbox + link de texto | Envio bloqueado se não marcado. | Desmarcado | PA — impede envio sem consentimento. |
+
+| Botão “Enviar” (estado) | Sistema (D) | Botão inativo até que o arquivo e o aceite sejam confirmados; ativa após validação. | Botão com estados (inativo/ativo) | Ativação condicional (arquivo + aceite). | Inativo (cinza). | PA + AL — evita envio incorreto e confirma intenção. |
