@@ -27,15 +27,9 @@
 | **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
-
 | Área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
-
 | Escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
-
 | Pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
-
 | Termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | Envio bloqueado se não marcado. | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
-
 | Aceite dos termos | Convencionais | Deve ser marcado para liberar o envio da imagem. | Checkbox | - | Desmarcado | PA: impede envio sem consentimento com os termos. |
-
 | Enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
