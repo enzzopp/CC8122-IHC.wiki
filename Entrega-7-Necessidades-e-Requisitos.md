@@ -27,7 +27,7 @@ A participação precisa ocorrer mediante **consentimento livre e esclarecido**,
 
 ---
 
-## 📋 3) Ferramenta de Coleta de Dados 
+## 📋 3) Ferramenta de Coleta de Dados (Enzo Pacheco)
 
 ### 3.1) Nome do instrumento e objetivo de aplicação
 **Questionário**, elaborado no Google Forms, com o objetivo de coletar informações sobre o perfil, necessidades e requisitos do usuário.
@@ -50,5 +50,27 @@ Ele está dividido em três seções principais:
 3. **Percepção sobre interpretabilidade:** expectativas em relação à explicação da IA e preferências quanto à forma de exibição dos resultados.  
 
 📎 **Instrumento de coleta:** [Questionário Google Forms – XAI4MED](https://forms.gle/rkE6w2w43yUeR2f8A)
+
+## 📋 4) Segunda Ferramenta de Coleta de Dados (Gabriel Destro)
+
+### 4.1) Nome do instrumento e objetivo de aplicação
+**Ferramenta de Avaliação Online**, desenvolvida em um site próprio, com a finalidade de reunir opiniões e percepções de usuários sobre as metodologias de explicabilidade em inteligência artificial (XAI), **GradCAM** e **LIME**. O propósito é compreender qual dessas abordagens apresenta melhor desempenho em termos de interpretabilidade e clareza para adoção na plataforma final.
+
+---
+
+### 4.2) Explicação sobre a aplicação
+A coleta é realizada **integralmente online**, por meio do site desenvolvido para o estudo, que garante **anonimato e liberdade de resposta** aos participantes.  
+
+Antes de iniciar o preenchimento, o participante recebe uma **breve contextualização sobre os objetivos da pesquisa**, incluindo uma explicação introdutória sobre as metodologias GradCAM e LIME e sua relevância para o entendimento dos resultados gerados por sistemas de IA.  
+O tempo médio estimado para conclusão da avaliação é de **10 a 15 minutos**, podendo variar conforme o ritmo individual de cada respondente.
+
+---
+
+### 4.3) Instrumento
+O instrumento utilizado é um **formulário digital** integrado ao site da pesquisa, composto por questões **fechadas e abertas**, organizadas em três blocos principais:
+
+1. **Informações sobre o participante:** idade, formação acadêmica, área de atuação e familiaridade com tecnologias baseadas em IA.  
+2. **Análise das metodologias XAI:** avaliação das características de cada abordagem (GradCAM e LIME), considerando aspectos como clareza visual, facilidade de interpretação e utilidade prática.  
+3. **Preferências e percepções gerais:** identificação do método considerado mais compreensível e aplicável na plataforma, além de espaço para comentários e sugestões sobre possíveis aprimoramentos.  
 
 
