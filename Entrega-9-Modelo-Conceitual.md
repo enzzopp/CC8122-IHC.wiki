@@ -40,7 +40,7 @@
 | título | Aplicação | Título da página: Fazer Upload da Radiografia | Texto | - | Ativo |-|
 | área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
 | escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
-| pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PP: confirma arquivo anexado corretamente. |
+| pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PA: confirma arquivo anexado corretamente. |
 | termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
 | aceite dos termos | Convencionais | Confirma a leitura e o aceite dos termos. | Checkbox | - | Desmarcado | PA: impede aceite sem leitura dos termos. |
 | enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
