@@ -24,6 +24,12 @@
 
 # Esquema Conceitual de Signos 👁️  
 
+| **Tela Inicial – Acessar Sistema (A)** |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
+| título | Aplicação | Representa a identidade visual do sistema, centralizado e em destaque. | texto | Não interativo. | Exibido ao iniciar o sistema. | - |
+| botão “ACESSAR” | Convencionais | Botão clicável que inicia o uso do sistema, levando à tela de upload. | Botão (texto + área clicável) | Deve estar funcional e visível. | Ativo | - |
+
 | **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
