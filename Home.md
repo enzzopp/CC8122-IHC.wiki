@@ -19,7 +19,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 7 - Necessidades e Requisitos de IHC](./Entrega-7-Necessidades-e-Requisitos)  
 - [x] [Entrega 8 - Ciclo de Vida de Engenharia da Usabilidade](./Entrega-8-Ciclo-de-Vida-de-Engenharia-da-Usabilidade)  
 - [x] [Entrega 9 - Modelo Conceitual](./Entrega-9-Modelo-Conceitual)  
-- [ ] [Entrega 10 - Testes Finais](./Entrega-10-Testes-Finais)  
+- [x] [Entrega 10 - MOLIC](./Entrega-10-MOLIC)  
 - [ ] [Entrega 11 - Conclusões e Resultados](./Entrega-11-Conclusoes-e-Resultados)  
 
 ---
