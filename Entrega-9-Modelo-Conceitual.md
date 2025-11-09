@@ -6,9 +6,7 @@
 
 # Mapa de Objetivos 🎯
 
-<img width="639" height="394" alt="image" src="https://github.com/user-attachments/assets/883e5120-411d-4a5e-b40f-fee945879baf" />
-
-
+<img width="798" height="458" alt="image" src="https://github.com/user-attachments/assets/7b4b922e-fc62-4565-865c-4228698e9c89" />
 
 # Cenário de Interação ⭐
 
