@@ -33,7 +33,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-## 2.1 Qure AI
+## 2.1 Qure AI (Enzo Pacheco)
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/user-attachments/assets/116dd225-8812-49a9-bba6-a72232d7e135" width="400" />
@@ -101,7 +101,7 @@ O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por 
 
 ---
 
-## 2.2 Lunit INSIGHT CXR
+## 2.2 Lunit INSIGHT CXR (Gabriel Destro)
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/user-attachments/assets/71a079ab-6052-4b4f-b9ad-3c57e94c2196" width="400" />
