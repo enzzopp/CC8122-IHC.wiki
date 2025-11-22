@@ -4,20 +4,7 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 
 ## 🔹 Análise Hierárquica de Tarefas (HTA)
 
-### ✔ Estrutura HTA
-
-0. Criar conta na plataforma  
-   1. Acessar tela de cadastro  
-   2. Preencher informações obrigatórias  
-       2.1 Inserir nome  
-       2.2 Inserir email  
-       2.3 Criar senha  
-       2.4 Inserir CPF  
-   3. Confirmar criação da conta  
-   4. Receber confirmação e redirecionamento ao login  
-**PLANO:** realizar 1 → completar 2 → executar 3 → aguardar 4
-
-### ✔ Tabela HTA
+IMAGEM
 
 | Objetivos / Operações | Problemas Identificados | Recomendações / Ações |
 |------------------------|-------------------------|------------------------|
@@ -103,3 +90,89 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 ## 🔹CTT
 
 <img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/ad87a292-912a-46e2-86f0-300176779bb5" />
+
+# Realizar Login na Plataforma
+
+Ao acessar a área de autenticação do XAI4MED, o usuário que já possui conta é direcionado para a tela de **Entrar**, onde deve informar *Email* e *Senha*. Após preencher os campos, o botão **“Entrar”** confirma o acesso e abre o sistema, permitindo que o usuário continue o fluxo de trabalho normalmente.
+
+## 🔹 Análise Hierárquica de Tarefas (HTA)
+
+IMAGEM
+
+| Objetivos / Operações | Problemas Identificados | Recomendações / Ações |
+|------------------------|-------------------------|------------------------|
+| **0. Realizar login na plataforma** 1>2>3 | **Input:** entrada na tela “Entrar”.<br> **Feedback:** campos preenchidos e transição para a tela seguinte.<br> **Plano:** acessar tela → preencher dados → confirmar login. | Fluxo deve ser simples, direto e sem distrações. |
+| **1. Acessar tela de login** | Usuário pode se confundir caso não veja opção para criar conta. | Incluir link visível **“Criar conta”** para alternar entre as telas. |
+| **2. Preencher credenciais** 2.1>2.2 | Problema: email ou senha podem ser inválidos sem aviso claro. | Exibir mensagens específicas de erro. |
+| **2.1 Inserir email** | Formato inválido pode causar falha silenciosa. | Validar e informar formato correto. |
+| **2.2 Inserir senha** | Senha incorreta é comum e pode gerar frustração. | Mostrar aviso direto: “Senha incorreta”. |
+| **3. Confirmar login** | Botão pode ser clicado sem preenchimento obrigatório. | Habilitar **“Entrar”** apenas após ambos os campos preenchidos. |
+
+---
+
+## 🔹GOMS
+
+### **GOAL 0:** Realizar login na plataforma XAI4MED
+
+---
+
+### GOAL 1: Acessar a tela de login
+
+**METHOD 1.A:** Acessar via URL direta  
+*(SEL.RULE: usuário já conhece o sistema e acessa diretamente pelo endereço web)*
+
+- **OP.1.A.1:** digitar a URL da página de login no navegador  
+- **OP.1.A.2:** aguardar carregamento da tela de login
+
+**METHOD 1.B:** Acessar a partir da tela de cadastro  
+*(SEL.RULE: usuário abriu a tela de cadastro, mas percebe que já possui conta)*
+
+- **OP.1.B.1:** clicar no link “Já tenho conta” ou “Ir para Login”  
+- **OP.1.B.2:** aguardar carregamento da tela de login
+
+---
+
+### GOAL 2: Preencher credenciais
+
+- **OP.2.A.1:** clicar no campo “Email”  
+- **OP.2.A.2:** digitar o email registrado  
+- **OP.2.A.3:** clicar no campo “Senha”  
+- **OP.2.A.4:** digitar a senha
+
+---
+
+### GOAL 3: Confirmar login
+
+**METHOD 3.A:** Login bem-sucedido  
+*(SEL.RULE: credenciais válidas foram inseridas)*
+
+- **OP.3.A.1:** revisar rapidamente email e senha  
+- **OP.3.A.2:** clicar no botão “Entrar”  
+- **OP.3.A.3:** aguardar validação do servidor
+
+**METHOD 3.B:** Corrigir erro de autenticação  
+*(SEL.RULE: sistema retorna mensagem de erro)*
+
+- **OP.3.B.1:** ler aviso “Email ou senha inválidos”  
+- **OP.3.B.2:** clicar no campo que contém erro  
+- **OP.3.B.3:** corrigir email ou senha  
+- **OP.3.B.4:** clicar novamente em “Entrar”
+
+---
+
+### GOAL 4: Avançar para o sistema
+
+**METHOD 4.A:** Acesso aprovado  
+*(SEL.RULE: autenticação concluída)*
+
+- **OP.4.A.1:** visualizar mensagem ou indicador de carregamento  
+- **OP.4.A.2:** aguardar redirecionamento para a página principal do sistema
+
+**METHOD 4.B:** Permanecer na tela  
+*(SEL.RULE: usuário precisa revisar informações antes de entrar)*
+
+- **OP.4.B.1:** clicar em “Voltar” para retornar à tela de cadastro  
+- **OP.4.B.2:** aguardar carregamento da tela correspondente
+
+---
+
