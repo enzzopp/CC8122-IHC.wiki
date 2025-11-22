@@ -1,6 +1,6 @@
 # Personas 
 
-## Persona Primária 🩺
+## Persona Primária (Autor: Enzo Porfirio) 🩺
 
 **Dr. Marcos Boteiro, radiologista – “não confio em números sozinhos, preciso ver as evidências”**  
 <img src="https://github.com/user-attachments/assets/dc4ee750-5eac-4d86-984c-6ec61874af8e" width="400" />
@@ -13,7 +13,7 @@ Seu objetivo é reduzir o tempo de análise de cada exame sem abrir mão da segu
 
 ---
 
-## Persona Secundária 👨‍👩‍👧
+## Persona Secundária (Autor: Enzo Porfirio) 👨‍👩‍👧
 
 **João Ferreira, paciente – “fico mais tranquilo quando consigo ver o que o médico mostra”**  
 <img src="https://github.com/user-attachments/assets/fd480b21-6629-44bc-912c-0fc0b49bbf51" width="400" />
