@@ -97,7 +97,7 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que já possui conta
 
 ## 🔹 Análise Hierárquica de Tarefas (HTA)
 
-IMAGEM
+<img width="695" height="280" alt="htaDeatro-Copy of Copy of Page-1 drawio" src="https://github.com/user-attachments/assets/edd9ffe7-2cf3-4877-917d-81943f002a7f" />
 
 | Objetivos / Operações | Problemas Identificados | Recomendações / Ações |
 |------------------------|-------------------------|------------------------|
