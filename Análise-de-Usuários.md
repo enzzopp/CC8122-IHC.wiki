@@ -193,15 +193,13 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 
 ---
 
-# Jornada do Usuário  
+# Jornada do Usuário (Autor: Enzo Porfirio)
 
 A jornada do usuário da ferramenta acontece dentro da rotina comum de hospitais e clínicas, em um ambiente muitas vezes movimentado e cheio de demandas simultâneas. O **Dr. Marcos Boteiro, radiologista**, começa seu dia acessando o sistema pelo navegador, em um computador ou tablet. A página inicial é simples, com o campo de upload em destaque. Ele seleciona a radiografia de tórax do paciente e envia para análise.  
 
 Enquanto o sistema processa a imagem, Marcos sente expectativa, mas também cautela. Ele já conhece outras ferramentas que dão apenas respostas automáticas e sabe que não pode confiar cegamente. Por isso, o ponto mais importante para ele é a explicação visual que acompanha o resultado. Quando a classificação aparece (Normal ou Pneumonia), junto com o mapa de calor destacando áreas suspeitas, o médico avalia se aquilo faz sentido clinicamente. Se as marcações coincidirem com o que ele esperava encontrar, sente-se mais seguro e agiliza sua tomada de decisão. Se não, mantém seu olhar crítico e segue com sua própria análise. A jornada do radiologista termina quando ele conclui e registra o laudo oficial no sistema do hospital.  
 
-Já o **paciente, João Ferreira**, não interage diretamente com a ferramenta. Sua experiência acontece durante a consulta. O médico mostra a radiografia processada em um monitor comum ou até em um tablet, apontando as regiões destacadas na imagem. João não entende os detalhes técnicos, mas ao ver visualmente “onde está o problema”, sente-se mais confiante e seguro sobre o diagnóstico. Para ele, a jornada termina nesse momento, quando recebe a explicação do médico junto com as orientações sobre o tratamento.  
+Já o **paciente, João Ferreira**, não interage diretamente com a ferramenta. Sua experiência acontece durante a consulta. O médico mostra a radiografia processada em um monitor comum ou até em um tablet, apontando as regiões destacadas na imagem. João não entende os detalhes técnicos, mas ao ver visualmente “onde está o problema”, sente-se mais confiante e seguro sobre o diagnóstico. Para ele, a jornada termina nesse momento, quando recebe a explicação do médico junto com as orientações sobre o tratamento.
 
-Por outro lado, existe também a jornada do **gestor hospitalar, Augusto Carrara**, que não usa a ferramenta, mas acompanha seus impactos. Seu primeiro contato geralmente é em reuniões com a equipe médica e de TI, onde recebe relatórios ou demonstrações do sistema. O que Augusto avalia é se a ferramenta realmente trouxe benefícios práticos: redução no tempo de análise, maior clareza nos diagnósticos e eficiência nos processos. Sua jornada termina quando decide se o hospital continuará usando a solução ou se ela não atende às necessidades de confiabilidade, custo e integração.  
-
-Dessa forma, a ferramenta atinge diferentes perfis: o radiologista, que utiliza diretamente para apoiar seu trabalho; o paciente, que percebe o valor pela explicação visual do médico; e o gestor, que observa os impactos e define a continuidade do uso. O ciclo só se encerra quando cada um atinge seu objetivo: laudo concluído, diagnóstico compreendido e decisão administrativa tomada.  
+Dessa forma, a ferramenta atinge diferentes perfis: o radiologista, que utiliza diretamente para apoiar seu trabalho; e o paciente, que percebe o valor pela explicação visual do médico. Assim, o ciclo só se encerra quando cada um atinge seu objetivo: laudo concluído, diagnóstico compreendido.  
 
