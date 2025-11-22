@@ -16,7 +16,7 @@ IMAGEM
 | **2.3 Criar senha** | Usuário pode inserir senha fraca ou esquecê-la. | Barra de força da senha e requisitos mínimos. |
 | **2.4 Inserir CPF** | Erros de digitação são comuns. | Aplicar máscara automática (000.000.000-00). |
 | **3. Confirmar criação da conta** | Pode ser clicado sem todos os campos preenchidos. | Ativar botão apenas após validações completas. |
-| **4. Receber confirmação e redirecionamento ao login** | Sem feedback, o usuário pode achar que não funcionou. | Exibir mensagem: “Conta criada com sucesso. Redirecionando...”. |
+| **4. Redirecionamento a tela inicial do sistema** | - | - |
 
 ## 🔹GOMS
 
