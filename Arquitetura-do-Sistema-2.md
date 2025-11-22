@@ -141,4 +141,4 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que já possui conta
 
 ## 🔹CTT
 
-<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/ad87a292-912a-46e2-86f0-300176779bb5" />
+<img width="1374" height="561" alt="htaDeatro-Copy of Page-4 drawio" src="https://github.com/user-attachments/assets/f4a6ed03-a599-4e48-b7f4-16cc41d4f1ad" />
