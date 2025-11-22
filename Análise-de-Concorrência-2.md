@@ -1,0 +1,71 @@
+## 2.2 Lunit INSIGHT CXR (Gabriel Destro)
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/71a079ab-6052-4b4f-b9ad-3c57e94c2196" width="400" />
+  <img src="https://github.com/user-attachments/assets/63a9c44f-8462-45e5-be18-9467cb312e9f" width="450" />
+</div>
+
+### Características e Funcionalidades
+
+- **Detecção avançada de anomalias**: Reconhece até 10 achados principais em radiografias de tórax, incluindo nódulos, consolidações, pneumotórax e efusões pleurais, com precisão de 97% a 99%.  
+
+- **DualScan System (CXR4)**: Utiliza dois motores de IA — um focado em identificar achados clínicos relevantes e outro em filtrar automaticamente exames normais, otimizando o fluxo de trabalho.  
+
+- **Triagem de exames normais**: É capaz de descartar até 92% dos casos normais da triagem manual, sem comprometer a detecção de 95% dos achados urgentes e críticos.  
+
+- **Comparação temporal de exames**: Permite acompanhar automaticamente a evolução de achados clínicos entre exames anteriores e atuais, facilitando o monitoramento de doenças.  
+
+- **Mapas visuais e scores de anormalidade**: Gera heatmaps e contornos sobre a imagem, além de fornecer uma pontuação de anormalidade para cada exame.  
+
+- **Relatórios estruturados**: Produz relatórios automáticos com descrição de achados clínicos e níveis de anormalidade, otimizando a documentação e priorização de casos.  
+
+- **Integração com PACS**: Compatível com sistemas hospitalares de arquivamento e comunicação de imagens, permitindo adoção rápida em fluxos já existentes.  
+
+- **Certificações internacionais**: Possui marcação CE e é amplamente utilizado em hospitais de referência mundial, como o Hospital Albert Einstein (Brasil) e instituições em Cingapura.  
+
+---
+
+### Experiência do Usuário (UX)
+
+- **Mapas de calor intuitivos**: As regiões suspeitas são destacadas em cores (verde, amarelo e vermelho), permitindo que o radiologista identifique rapidamente áreas críticas sem esforço cognitivo elevado.  
+
+- **Gráfico de legenda de calor**: A interface inclui uma legenda visual que indica a intensidade dos achados (de “baixa suspeita” até “alta suspeita”), ajudando na interpretação rápida e padronizada dos resultados.
+
+- **Imagem centralizada e foco absoluto**: O exame é exibido no centro da tela em destaque, enquanto os elementos de interface permanecem discretos, garantindo máxima atenção ao conteúdo clínico.  
+
+- **Menu lateral único e minimalista**: O sistema concentra todas as opções principais em um menu lateral simplificado, reduzindo distrações e focando exclusivamente na análise radiológica.  
+
+- **Botões rápidos e intuitivos**: Funções essenciais como **download de relatórios, exportação de imagens e ajustes básicos** ficam acessíveis em botões de fácil localização, otimizando a agilidade no uso diário.  
+
+- **Interface limpa e organizada**: Poucos elementos visuais, contraste adequado e distribuição equilibrada de informações, evitando poluição visual e melhorando a legibilidade.  
+
+- **Responsividade da interface**: Adaptada para diferentes monitores médicos de alta resolução e estações comuns, mantendo consistência visual e experiência fluida em qualquer dispositivo.  
+
+---
+
+### Preços e Modelos de Negócio
+
+- Informações detalhadas de preços não são amplamente divulgadas. O acesso geralmente ocorre por meio de contato com representantes locais ou parceiros autorizados.
+
+---
+
+### Padrões e Tendências de Mercado
+
+**Padrões de Design e Interação:**
+- Interface minimalista com foco na imagem radiológica.  
+- Uso de **heatmaps coloridos** como ferramenta de apoio ao diagnóstico.  
+- Relatórios estruturados e integrados ao fluxo de trabalho clínico.  
+
+**Tendências Tecnológicas:**
+- Crescente uso da IA em triagem clínica e programas de saúde pública (tuberculose, COVID-19, pneumonia).  
+- Integração cada vez maior com PACS e sistemas de gestão hospitalar.  
+- Reconhecimento internacional com **validação científica robusta** em periódicos como *Radiology*.  
+
+---
+
+**Referências:**
+- [Lunit.io – Insight CXR](https://www.lunit.io/products/cxr)  
+- [Blackford Analysis – Lunit INSIGHT CXR](https://blackfordanalysis.com/ai-portfolio-lunit-insight-cxr)  
+- [Strattner – Lunit no Brasil](https://www.strattner.com.br/produtos-digitais/lunit-insight-cxr/)  
+- [Radiology – Estudo comparativo](https://pubs.rsna.org/doi/full/10.1148/radiol.212874)  
+- [PRNewswire – Performance em nódulos pulmonares](https://www.prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html)  
