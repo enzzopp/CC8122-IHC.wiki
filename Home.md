@@ -20,8 +20,8 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 8 - Ciclo de Vida de Engenharia da Usabilidade](./Ciclo-de-Vida-de-Engenharia-da-Usabilidade)  
 - [x] [Entrega 9 - Modelo Conceitual](./Modelo-Conceitual)  
 - [x] [Entrega 10 - MOLIC](./MOLIC)  
-- [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Prototipo-Alta-Fidelidade) (Enzo Pacheco)
-- [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Prototipo-Alta-Fidelidade-2) (Gabriel Destro)
+- [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Protótipo-de-Tela) (Enzo Pacheco)
+- [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Protótipo-de-Tela-2) (Gabriel Destro)
 
 ---
 
