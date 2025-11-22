@@ -39,11 +39,11 @@
 | **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
-| título | Aplicação | Título da página: Fazer Upload da Radiografia | Texto | - | Ativo |-|
+| título | Aplicação | Título da página: Faça o Upload da Radiografia | Texto | - | Ativo |-|
 | área reservada | Convencionais | Zona destacada na tela com ícone e instrução "Arraste a imagem aqui". | Área interativa + ícone + texto | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Vazia | PP + PA: orienta e limita formatos de arquivos, impossibilitando envio quando inválidos. |
-| escolher arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
+| selecionar arquivo | Convencionais | Alternativa para abrir o explorador de arquivos do dispositivo. | Botão (texto) | Aceita apenas imagens JPG/PNG. / Não pode ser nulo. | Disponível | PP: fornece opção de clique através do botão. |
 | pré-visualização da radiografia | Aplicação | Exibe a imagem após anexação. | Imagem | Visível somente após seleção do usuário. | Oculta | PA: confirma arquivo anexado corretamente. |
-| termos de Uso e Privacidade | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
+| política e termos de uso | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
 | aceite dos termos | Convencionais | Confirma a leitura e o aceite dos termos. | Checkbox | - | Desmarcado | PA: impede aceite sem leitura dos termos. |
 | enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
 
@@ -61,5 +61,5 @@
 | radiografia original | Aplicação | Exibe a imagem enviada pelo usuário, acompanhada pelo título "Original". | Imagem + texto | - | - | - |
 | mapa de calor explicativo | Aplicação | Exibe a imagem gerada pelo sistema, acompanhada pelo título "Grad-CAM" | Imagem + texto  | - | | - | | - |
 | descrição textual | Aplicação | Permite ao usuário visualizar a descrição explicativa das regiões destacadas (legenda). | Botão | - | - | - |
-| ícone de home | Aplicação | Localizado no canto superior direito da tela de resultados. Representa o retorno à tela inicial do sistema. | Ícone interativo | - | Ativo | - |
+| ícone de home | Aplicação | Localizado no canto superior esquerdo da tela de resultados. Representa o retorno à tela inicial do sistema. | Ícone interativo | - | Ativo | - |
 
