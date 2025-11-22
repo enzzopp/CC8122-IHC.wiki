@@ -10,7 +10,7 @@ As telas representam as seguintes etapas:
 
 ### 📸 Prototipação em Papel
 
-<img src="/mnt/data/517761520-2e0bee23-2ee7-4f03-b8b9-373c2113f90b.jpg" height="500" />
+<img src="https://github.com/user-attachments/assets/dcf51e41-bb9b-4bc6-9a6f-5f48c03f7831" height="500" />
 
 ## ✏️ Resultado da Simulação
 
