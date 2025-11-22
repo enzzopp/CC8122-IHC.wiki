@@ -26,16 +26,7 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 
 ### GOAL 1: Acessar a tela de cadastro
 
-**METHOD 1.A:** Acessar cadastro pela tela inicial  
-*(SEL.RULE: o usuário chega pela primeira vez ao sistema e deseja criar uma conta)*
-
-- **OP.1.A.1:** clicar em “Criar Conta” na tela inicial  
-- **OP.1.A.2:** aguardar carregamento da tela de cadastro  
-
-**METHOD 1.B:** Acessar cadastro vindo da tela de login  
-*(SEL.RULE: o usuário entrou na tela de login mas ainda não possui conta)*  
-
-- **OP.1.B.1:** clicar no link “Criar uma conta”  
+- **OP.1.B.1:** clicar no link “Criar uma conta” na tela de login
 - **OP.1.B.2:** aguardar carregamento da tela de cadastro  
 
 ---
