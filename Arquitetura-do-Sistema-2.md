@@ -141,38 +141,28 @@ IMAGEM
 
 ---
 
-### GOAL 3: Confirmar login
+### GOAL 3: Confirmar login e tratar resposta do sistema
 
 **METHOD 3.A:** Login bem-sucedido  
-*(SEL.RULE: credenciais válidas foram inseridas)*
+*(SEL.RULE: credenciais corretas foram inseridas)*
 
 - **OP.3.A.1:** revisar rapidamente email e senha  
 - **OP.3.A.2:** clicar no botão “Entrar”  
-- **OP.3.A.3:** aguardar validação do servidor
+- **OP.3.A.3:** aguardar resposta do servidor  
+- **OP.3.A.4:** ao receber confirmação, avançar automaticamente para a página principal do sistema
 
 **METHOD 3.B:** Corrigir erro de autenticação  
-*(SEL.RULE: sistema retorna mensagem de erro)*
+*(SEL.RULE: credenciais inválidas ou formato incorreto)*
 
-- **OP.3.B.1:** ler aviso “Email ou senha inválidos”  
-- **OP.3.B.2:** clicar no campo que contém erro  
-- **OP.3.B.3:** corrigir email ou senha  
-- **OP.3.B.4:** clicar novamente em “Entrar”
-
----
-
-### GOAL 4: Avançar para o sistema
-
-**METHOD 4.A:** Acesso aprovado  
-*(SEL.RULE: autenticação concluída)*
-
-- **OP.4.A.1:** visualizar mensagem ou indicador de carregamento  
-- **OP.4.A.2:** aguardar redirecionamento para a página principal do sistema
-
-**METHOD 4.B:** Permanecer na tela  
-*(SEL.RULE: usuário precisa revisar informações antes de entrar)*
-
-- **OP.4.B.1:** clicar em “Voltar” para retornar à tela de cadastro  
-- **OP.4.B.2:** aguardar carregamento da tela correspondente
+- **OP.3.B.1:** clicar em “Entrar”  
+- **OP.3.B.2:** ler mensagem “Email ou senha inválidos”  
+- **OP.3.B.3:** identificar qual campo está incorreto  
+- **OP.3.B.4:** clicar no campo com erro  
+- **OP.3.B.5:** corrigir email ou senha  
+- **OP.3.B.6:** reenviar clicando novamente em “Entrar”
 
 ---
 
+## 🔹CTT
+
+<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/ad87a292-912a-46e2-86f0-300176779bb5" />
