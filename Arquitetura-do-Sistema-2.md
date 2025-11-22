@@ -60,7 +60,8 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 
 - **OP.3.A.1:** verificar visualmente se todos os campos estão completos  
 - **OP.3.A.2:** clicar no botão “Criar Conta”  
-- **OP.3.A.3:** aguardar validação dos dados em tempo real  
+- **OP.3.A.3:** aguardar validação dos dados
+- **OP.3.A.4:** aguardar redirecionamento para a tela inicial do sistema
 
 **METHOD 3.B:** Corrigir erros de validação  
 *(SEL.RULE: algum campo apresenta erro ou formato inválido)*  
@@ -68,22 +69,6 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 - **OP.3.B.1:** identificar campo destacado com erro  
 - **OP.3.B.2:** corrigir o conteúdo do campo informado  
 - **OP.3.B.3:** reenviar clicando novamente em “Criar Conta”  
-
----
-
-### GOAL 4: Receber confirmação do cadastro
-
-**METHOD 4.A:** Confirmação com redirecionamento automático  
-*(SEL.RULE: cadastro realizado com sucesso)*  
-
-- **OP.4.A.1:** ler mensagem “Cadastro realizado com sucesso”  
-- **OP.4.A.2:** aguardar redirecionamento para a tela inicial do sistema
-
-**METHOD 4.B:** Retornar manualmente ao login  
-*(SEL.RULE: usuário prefere clicar ao invés de aguardar)*  
-
-- **OP.4.B.1:** clicar no botão/link “Ir para Login”  
-- **OP.4.B.2:** aguardar carregamento da tela inicial do sistema 
 
 ---
 
