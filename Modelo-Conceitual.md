@@ -25,7 +25,7 @@
 | > Processar imagem enviada pelo usuário | D: **Processando a imagem enviada**... Aguarde por favor. <br><br>U: Ok, estou esperando. <br><br>D: Aplicando modelo de Inteligência Artificial para classificar o exame. <br><br>D: Classificação em andamento: Normal / Pneumonia. <br><br>D: Gerando mapa de calor explicativo da análise. <br><br>D: Preparando visualização dos resultados. Isso pode levar alguns segundos. <br><br>D: Pronto! O processamento foi concluído. |
 | > Exibir resultados da análise | D: Aqui estão os **resultados da análise**. À esquerda, a radiografia **original**; à direita, o **mapa de calor** gerado pela IA. <br><br>D: O modelo classificou o exame como **“Pneumonia — 91,7% de probabilidade”**. <br><br>D: Deseja visualizar também uma **descrição textual** explicando as áreas destacadas? <br><br>U: Sim, quero ver a explicação para entender melhor o resultado. <br><br>D: Certo. As áreas em vermelho indicam regiões de maior atenção e as amarelas mostram áreas secundárias. <br><br>U: Agora ficou claro. As manchas estão próximas ao limite da imagem, é um erro do modelo. |
 | Voltar à tela inicial | U: Terminei de visualizar os resultados. Como faço para voltar à tela inicial? <br><br>D: Para retornar, clique no **ícone de home** localizado no **canto superior direito** da tela. <br><br>U: Ok, cliquei no ícone. <br><br>D: Certo! Aqui está a tela inicial novamente. |
-| > Sair do sistema | U: Certo, quero sair do sistema. Como faço para deslogar? <br><br>D: Para sair, clique no **ícone de sair** localizado no **canto superior esquerdo** da tela inicial. <br><br>U: Ok, cliquei no ícone. <br><br>D: Certo! Aqui está a tela de login. |
+| Sair do sistema | U: Certo, quero sair do sistema. Como faço para deslogar? <br><br>D: Para sair, clique no **ícone de sair** localizado no **canto superior esquerdo** da tela inicial. <br><br>U: Ok, cliquei no ícone. <br><br>D: Certo! Aqui está a tela de login. |
 
 # Esquema Conceitual de Signos 👁️  
 
@@ -34,6 +34,7 @@
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
 | título | Aplicação | Representa a identidade visual do sistema, centralizado e em destaque. | texto | Não interativo. | Exibido ao iniciar o sistema. | - |
 | botão “ACESSAR” | Convencionais | Botão clicável que inicia o uso do sistema, levando à tela de upload. | Botão (texto + área clicável) | Deve estar funcional e visível. | Ativo | - |
+| ícone “Deslogar/Sair” | Convencionais | Ícone clicável que desloga o usuário atual do sistema do sistema, levando-o à tela de login novamente. | Ícone clicável | Deve estar funcional e visível. | Ativo | - |
 
 | **Upload da Radiografia (U) - Processo de envio da imagem pelo usuário** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
