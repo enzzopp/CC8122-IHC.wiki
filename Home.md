@@ -21,6 +21,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 9 - Modelo Conceitual](./Entrega-9-Modelo-Conceitual)  
 - [x] [Entrega 10 - MOLIC](./Entrega-10-MOLIC)  
 - [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Entrega-11-Prototipo-Alta-Fidelidade) (Enzo Pacheco)
+- [x] [Entrega 11 - Protótipo de Alta Fidelidade](./Entrega-11-Prototipo-Alta-Fidelidade-2) (Gabriel Destro)
 
 ---
 
