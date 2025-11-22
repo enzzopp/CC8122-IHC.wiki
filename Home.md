@@ -10,7 +10,8 @@ Clique em cada entrega para acessar os detalhes.
 
 - [x] [Entrega 1 - Conhecendo o Problema](./Conhecendo-o-Problema)  
 - [x] [Entrega 2 - Análise de Concorrência](./Análise-de-Concorrência)  
-- [x] [Entrega 3 - Análise de Usuários](./Análise-de-Usuários)  
+- [x] [Entrega 3 - Análise de Usuários](./Análise-de-Usuários) (Enzo Pacheco)
+- [x] [Entrega 3 - Análise de Usuários](./Análise-de-Usuários-2) (Gabriel Destro)
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema) (Enzo Pacheco)
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema-2) (Gabriel Destro)
 - [x] [Entrega 5 - Arquitetura do Sistema](./Arquitetura-do-Sistema) (Enzo Pacheco)
