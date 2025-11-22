@@ -1,3 +1,38 @@
+---
+
+# 🎯 1) Público-Alvo
+
+O público-alvo do sistema de apoio ao diagnóstico de pneumonia é formado por **profissionais da área da saúde**, em especial **médicos radiologistas, pneumologistas, clínicos gerais e profissionais de diagnóstico por imagem**.  
+
+---
+
+### 👥 Características Demográficas
+- **Idade:** ampla faixa etária (25 a 75 anos), contemplando desde médicos residentes em início de carreira até especialistas experientes.  
+- **Localização:** maior concentração em **grandes centros urbanos e hospitais de referência**, onde há maior volume de exames e adoção de tecnologias emergentes.  
+- **Formação acadêmica:** nível superior e especializações médicas (radiologia, pneumologia, clínica geral).  
+- **Instituições:** hospitais públicos, privados, clínicas de diagnóstico por imagem.  
+
+---
+
+### 👨‍⚕️ Características Profissionais
+- Responsáveis pelo **diagnóstico de doenças pulmonares**, como a pneumonia, a partir da análise de radiografias de tórax.  
+- Atuam em **ambientes clínicos críticos e de alta pressão**, onde diagnósticos incorretos podem trazer consequências graves.  
+- São os **usuários finais diretos** de sistemas de suporte à decisão clínica e precisam de ferramentas que aumentem a precisão e a confiabilidade.  
+
+---
+
+### 🧠 Características Comportamentais 
+- Demonstram **resistência e desconfiança** em adotar novas tecnologias.  
+- Valorizam a **explicabilidade e a transparência**, desejando compreender os critérios que levaram o algoritmo a uma decisão.  
+- Buscam ferramentas que ofereçam **apoio confiável, transparente e seguro**, alinhadas à **medicina baseada em evidências**.  
+- Necessitam de sistemas que forneçam não apenas resultados (ex.: *“pneumonia detectada”*), mas também **justificativas visuais e contextualizadas** para aumentar a confiabilidade clínica da solução.  
+
+---
+
+# 🏆 2) Análise de Concorrência  
+
+---
+
 ## 2.2 Lunit INSIGHT CXR (Gabriel Destro)
 
 <div style="display: flex; gap: 10px;">
