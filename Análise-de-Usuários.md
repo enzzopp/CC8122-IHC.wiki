@@ -55,7 +55,7 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 
 ---
 
-## 🩺 Persona Primária – Dr. Marcos Boteiro (Radiologista)
+## 🩺 Persona Primária – Dr. Marcos Boteiro (Radiologista) (Autor: Enzo Porfirio)
 
 **O que pensa e sente?**  
 - Preocupação com a responsabilidade do diagnóstico.  
@@ -89,7 +89,7 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 
 ---
 
-## 👨‍👩‍👧 Persona Secundária – João Ferreira (Paciente)
+## 👨‍👩‍👧 Persona Secundária – João Ferreira (Paciente) (Autor: Enzo Porfirio)
 
 **O que pensa e sente?**  
 - Quer segurança e clareza sobre sua saúde.  
@@ -128,7 +128,7 @@ Apesar de não atuar diretamente nos sistemas clínicos, Augusto costuma partici
 
 ---
 
-## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar)
+## 🏥 Persona Extrema – Augusto Carrara (Gestor Hospitalar) (Autor: Gabriel Destro)
 
 **O que pensa e sente?**  
 - Preocupado com custos, eficiência e reputação do hospital.  
