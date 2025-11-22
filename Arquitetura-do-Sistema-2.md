@@ -65,7 +65,7 @@ Ao acessar a área de autenticação do XAI4MED, o usuário que ainda não possu
 
 ## 🔹CTT
 
-<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/ad87a292-912a-46e2-86f0-300176779bb5" />
+<img width="1234" height="441" alt="Untitled Diagram drawio (1)" src="https://github.com/user-attachments/assets/46f60d27-a860-4282-b028-53d855d5eb27" />
 
 # Realizar Login na Plataforma
 
