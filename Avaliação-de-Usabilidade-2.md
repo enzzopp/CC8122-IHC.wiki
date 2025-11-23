@@ -41,7 +41,7 @@
 
 ---
 
-## D) Link do vídeo ()
+## D) Link do vídeo (Guilherme - Estudante de Biomedicina) Persona: Marcos Boteiro
 
 📎 [Vídeo](https://www.youtube.com/watch?v=TIewX1gmKiM)
 
