@@ -38,7 +38,7 @@
 | Upload da Radiografia | Sucesso | 0 |  - | 40s | Alto |
 | Aguardar Processamento | Sucesso | 0 | - | 25s | Alto |
 | Visualizar Resultados | Sucesso Parcial | 1 | Compreensão: Não percebeu o botão gerar texto descritivo. | 20s | Médio |
-| Encerrar Sessão |  |  |  |  |
+| Encerrar Sessão | Sucesso Parcial | 2 | Compreensão: Confusão sobre a funcionalidade do ícone de home e no ícone de saída, ao encerrar a sessão. | Médio |
 
 ---
 
@@ -55,3 +55,5 @@
 ---
 
 ## F) Conclusão da Avaliação por Observação do Usuário
+
+A partir da análise de observação realizada no sistema, observa-se que a experiência geral de uso foi positiva, com alto índice de sucesso e ausência de erros críticos nas etapas essenciais, como login, criação de conta, upload da radiografia e acompanhamento do processamento. Os usuários demonstraram facilidade em executar ações centrais e compreender o fluxo principal, mantendo níveis elevados de satisfação e tempos baixos de execução. No entanto, algumas dificuldades de compreensão surgiram em etapas específicas, como a identificação do botão de gerar texto descritivo e a interpretação dos ícones relacionados à navegação e ao encerramento da sessão, o que revela pontos de melhoria na clareza visual e semântica de certos elementos da interface. Apesar desses pequenos entraves, o sistema mostrou-se funcional, intuitivo e eficiente, indicando que ajustes pontuais em rotulagem, iconografia e comunicação podem elevar ainda mais a usabilidade e proporcionar uma experiência mais fluida e consistente ao usuário.
