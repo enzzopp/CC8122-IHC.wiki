@@ -6,7 +6,7 @@
 
 <img src="https://github.com/user-attachments/assets/990eef32-f0c5-4c66-b0dd-a899f2af1961" width="100%" />
 
-<img src="https://github.com/user-attachments/assets/c77d0871-0ddd-4981-ad77-34142b15c085" width="100%" />
+<img src="https://github.com/user-attachments/assets/6806a5e1-c57e-4fb8-a897-5332b45129a5" width="100%" />
 
 <img src="https://github.com/user-attachments/assets/369f4b10-018e-4d24-9b7f-5c6563d7eea3" width="100%" />
 
