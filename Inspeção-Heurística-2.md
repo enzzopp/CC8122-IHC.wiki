@@ -1,8 +1,8 @@
 ## Violações das heurísticas de Nielsen (1994)
 
-| Nº | Heurística e Descrição | Grau de Severidade | Tela |
-| :--: | :---- | :----: | :---- |
-| **1** | **Visibilidade do status do sistema:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo através de feedback apropriado, em um tempo razoável. |  |  |
+| Nº | Heurística e Descrição | Grau de Severidade | Observação | Tela |
+| :--: | :---- | :----: | :---- | :---- |
+| **1** | **Visibilidade do status do sistema:** O sistema deve sempre manter os usuários informados sobre o que está acontecendo através de feedback apropriado, em um tempo razoável. | 2 | Ao clicar no botão Acessar, não há confirmação instantânea, animação de carregamento ou mensagem clara. A navegação só avança, mas sem informar o que ocorreu. | <img width="100%" src="https://github.com/user-attachments/assets/71aee107-957a-4a73-a4fc-1c8933e4b87d" /> |
 | **2** | **Compatibilidade entre sistema e mundo real:** O sistema deve utilizar a linguagem do usuário, com palavras, frases e conceitos familiares para ele, ao invés de termos específicos de sistemas. Seguir convenções do mundo real, fazendo com que a informação apareça em uma ordem lógica e natural. |  |  |
 | **3** | **Controle e liberdade para o usuário:** Estão relacionados à situação em que os usuários frequentemente escolhem as funções do sistema por engano e então necessitam de "uma saída de emergência" claramente definida para sair do estado não desejado sem ter que percorrer um longo diálogo. É necessário suporte a undo e redo. |  |  |
 | **4** | **Consistência e padrões:** Referem-se ao fato de que os usuários não deveriam ter acesso a diferentes situações, palavras ou ações representando a mesma coisa. A interface deve ter convenções não-ambíguas. |  |  |
