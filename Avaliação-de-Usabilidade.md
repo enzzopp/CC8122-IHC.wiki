@@ -10,18 +10,19 @@
 
 ### Tabela: Etapas e Descrição Completa da Avaliação
 
-| Etapa | Descrição | Objetivo | Saída Esperada |
-| :---- | :---- | :---- | :---- |
-| **1. Início da Pesquisa** | Recepção do participante e contextualização geral. | Criar um ambiente confortável e explicar o propósito geral da pesquisa. | Participante ambientado. |
-| **2. Apresentação do Propósito da Pesquisa** | Explicação clara sobre o objetivo da avaliação do XAI4MED. | Garantir compreensão sobre o motivo da atividade. | Participante informado. |
-| **3. Aceite do Termo de Consentimento** | Entrega e leitura do Termo de Consentimento Livre e Esclarecido. | Obter autorização ética e voluntária. | Termo assinado. |
-| **4. Questionário de Perfil** | Preenchimento do instrumento inicial (Google Forms). | Coletar perfil e experiência prévia. | Dados de perfil armazenados. |
-| **5. Explicar Objetivo Principal do Sistema** | Apresentar, de forma breve, a função do XAI4MED. | Permitir que o usuário entenda o contexto do protótipo. | Participante contextualizado. |
-| **6. Iniciar Interação com o Protótipo** | Entrega do protótipo e início das tarefas. | Dar início à avaliação prática. | Usuário em atividade. |
-| **7. Realizar Login ou Criar Conta** | Usuário decide entre entrar com conta ou se cadastrar. | Avaliar clareza entre fluxos de login/cadastro. | Acesso ao sistema. |
-| **8. Acessar Tela Inicial** | Após login, participante visualiza a página inicial. | Garantir entendimento da navegação inicial. | Tela inicial acessada. |
-| **9. Fazer Upload da Radiografia** | Usuário anexa arquivo via drag and drop ou seleção manual. | Avaliar clareza do processo de upload. | Imagem anexada. |
-| **10. Visualizar Resultados** | Participante analisa radiografia, mapa de calor e texto explicativo. | Observar entendimento e interpretação das explicações da IA. | Compreensão parcial ou total da análise. |
-| **11. Encerrar Sessão** | Usuário faz logout ou encerra a atividade. | Testar clareza do ícone de saída. | Sessão encerrada. |
-| **12. Coleta de Considerações Finais** | Realização de entrevista pós-teste. | Obter impressões, desconfortos, sugestões. | Dados qualitativos coletados. |
-| **13. Fim da Pesquisa** | Encerramento formal. | Finalizar processo de maneira ética e organizada. | Encerramento registrado. |
+| Etapa | Descrição |
+| :---- | :---- |
+| **1. Início da Pesquisa** | O participante é recebido e ambientado. O pesquisador explica brevemente que será realizada uma avaliação de usabilidade do sistema XAI4MED. O objetivo é criar um ambiente confortável, esclarecer que a participação é voluntária e preparar o participante para a atividade. |
+| **2. Apresentação do Propósito da Pesquisa** | O pesquisador apresenta com clareza o objetivo da avaliação: observar como o usuário interage com o protótipo do XAI4MED, identificar problemas de usabilidade, rupturas de comunicação e dificuldades ao longo do fluxo (cadastro/login, upload, análise e interpretação dos resultados). |
+| **3. Aceite do Termo de Consentimento** | O Termo de Consentimento Livre e Esclarecido é entregue e lido. O pesquisador esclarece dúvidas e garante que o participante compreenda direitos, privacidade e voluntariedade. Após a assinatura, inicia-se a parte prática. |
+| **4. Questionário de Perfil** | O participante preenche um breve formulário online (Google Forms) com dados básicos: idade, experiência com tecnologia, familiaridade com sistemas médicos e com IA. Isso ajuda a contextualizar a interpretação dos resultados da avaliação. |
+| **5. Explicar Objetivo Principal do Sistema** | O pesquisador explica, de forma breve e não instrutiva, que o XAI4MED é um sistema de análise radiográfica que utiliza IA e gera explicações visuais e textuais. Não são dadas instruções de uso, apenas uma contextualização para que o teste não seja enviesado. |
+| **6. Iniciar Interação com o Protótipo** | O participante recebe acesso ao protótipo e é informado de que realizará tarefas reais enquanto o pesquisador observa. O participante é lembrado de que deve agir naturalmente e verbalizar dúvidas quando achar necessário. |
+| **7. Realizar Login ou Criar Conta** | O participante inicia a primeira tarefa do fluxo: criar uma conta ou realizar login, dependendo do cenário. Essa etapa observa possíveis confusões entre “Criar Conta” e “Fazer Login”, clareza dos campos, uso do ícone de visualização de senha e validações básicas. |
+| **8. Acessar Tela Inicial** | Após o cadastro/login, o participante é direcionado para a tela inicial do XAI4MED. Avalia-se se ele entende a navegação principal e reconhece o botão para enviar radiografia. |
+| **9. Fazer Upload da Radiografia** | O participante seleciona ou arrasta uma radiografia para o sistema. O pesquisador observa entendimento sobre área de upload, identificação do botão “Selecionar arquivo”, aceitação dos termos e percepção da pré-visualização. |
+| **10. Visualizar Resultados** | Após o processamento, o participante observa a radiografia original, o mapa de calor e o texto explicativo da IA. O pesquisador avalia compreensão do mapa, clareza da comparação entre as imagens, confiança na decisão da IA e interpretação do texto. |
+| **11. Encerrar Sessão** | O participante procura e utiliza o botão ou ícone de saída. Essa etapa avalia se o ícone de logout é claro e facilmente identificável. |
+| **12. Coleta de Considerações Finais** | O pesquisador realiza uma entrevista breve perguntando sobre dificuldades, pontos positivos, sugestões e percepção geral da experiência. Os dados são coletados de forma qualitativa. |
+| **13. Fim da Pesquisa** | O pesquisador encerra formalmente o estudo, agradece a participação e registra o encerramento da sessão. |
+
