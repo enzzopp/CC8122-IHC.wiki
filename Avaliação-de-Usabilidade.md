@@ -42,7 +42,7 @@
 
 ---
 
-## D) Link do vídeo (João) - Protótipo Estático de Alta Fidelidade
+## D) Link do vídeo (João - Persona Paciente) - Protótipo Estático de Alta Fidelidade
 
 📎 [Vídeo](https://youtu.be/tJRBrVRpH_I)
 
