@@ -19,6 +19,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 9 - Modelo Conceitual](./Modelo-Conceitual)  
 - [x] [Entrega 10 - MOLIC](./MOLIC)  
 - [x] [Entrega 11 - Protótipo de Tela](./Protótipo-de-Tela)
+- [x] [Entrega 12 - Planejamento de Usabilidade ](./Planejamento-de-Usabilidade)
 
 ## 📑 Entregas (Gabriel Destro)
 
@@ -33,6 +34,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 9 - Modelo Conceitual](./Modelo-Conceitual-2)   
 - [x] [Entrega 10 - MOLIC](./MOLIC-2)  
 - [x] [Entrega 11 - Protótipo de Tela](./Protótipo-de-Tela-2)
+- [x] [Entrega 12 - Planejamento de Usabilidade ](./Planejamento-de-Usabilidade)
 
 ---
 
