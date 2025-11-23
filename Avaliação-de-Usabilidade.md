@@ -43,11 +43,9 @@
 
 ## D) Link do vídeo (João - Estudante)
 
-
+📎 [Vídeo](../blob/main/RelatorioHeuristica.doc)
 
 ---
 
 ## E) Conclusão da Avaliação por Observação do Usuário
-
-
 
