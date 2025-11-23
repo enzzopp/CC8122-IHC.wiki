@@ -2,7 +2,9 @@
 
 <img width="745" height="440" alt="obj" src="https://github.com/user-attachments/assets/5f571083-b086-4d2e-82a6-b8e66366994b" />
 
-_O objetivo Acessar sistema é feito na outra entrega [Acessar Sistema](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
+*_O objetivo Acessar sistema é feito na outra entrega [Acessar Sistema](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
+
+*_O diagrama de consolidação é feito na outra entrega [Acessar Sistema](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
 
 ---
 
