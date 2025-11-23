@@ -47,7 +47,7 @@
 
 ---
 
-## **Tela de Login – Acessar Plataforma (L)**
+## **Tela de Login – Realizar Login (L)**
 
 | **Signo** | **Origem** | **Observações** | **Tipo de conteúdo** | **Restrição sobre conteúdo** | **Valor default** | **Prevenção e Recuperação** |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
