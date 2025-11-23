@@ -102,3 +102,8 @@ Assinatura: ___________________________________
 Nome: _______________________________________  
 Assinatura: ___________________________________
 
+---
+
+## Questionário
+
+📎 **Instrumento de coleta:** [Questionário Google Forms – XAI4MED](https://forms.gle/rkE6w2w43yUeR2f8A)
