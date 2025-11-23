@@ -1,3 +1,9 @@
+# Mapa de Objetivos 🎯
+
+<img width="745" height="440" alt="obj" src="https://github.com/user-attachments/assets/5f571083-b086-4d2e-82a6-b8e66366994b" />
+
+---
+
 # Design Centrado na Comunicação ✏️  
 
 ## **Nome do Cenário:** Criar Conta na Plataforma
