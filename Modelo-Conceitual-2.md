@@ -17,8 +17,7 @@
 | Ir ao cadastro | U: Não tenho conta ainda. Como faço? <br><br>D: É só clicar em **“Criar cadastro”**. <br><br>U: Cliquei. <br><br>D: Pronto! Você foi direcionado para a **tela de criação de conta**. |
 | Realizar Login | U: Quero acessar o sistema. <br><br>D: Certo! Você está na **tela de login**. |
 | > Preencher credenciais | D: Primeiro, clique no campo **“Digite seu email”** e insira o endereço cadastrado. <br><br>U: Email inserido. <br><br>D: Agora clique no campo **“Digite sua senha”**. Você pode usar o **ícone de olho** para visualizar sua senha. <br><br>U: Senha digitada. |
-| > Acessar sistema | D: Ótimo! Clique no botão **“Acessar”** para entrar na plataforma. <br><br>U: Cliquei no botão. <br><br>D: Validando as informações... |
-| > Erro ou sucesso no login | D: Login realizado com sucesso! Você será direcionado para a página inicial do sistema. <br><br>U: Tudo certo. <br><br><br>**OU (em caso de erro):** <br><br>D: O email ou a senha estão incorretos. <br><br>D: Por favor, revise suas informações ou clique em **“Esqueci minha senha”**, caso necessário. |
+| > Acessar sistema | D: Ótimo! Clique no botão **“Acessar”** para entrar na plataforma. <br><br>U: Cliquei no botão. <br><br>D: Validando as informações... <br><br> Você será direcionado automaticamente para a **tela inicial do sistema**.<br><br> U: Ok, estou vendo a página inicial. |
 
 
 # Esquema Conceitual de Signos 👁️
