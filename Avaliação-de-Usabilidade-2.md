@@ -33,16 +33,16 @@
 
 | Tarefa | Grau de Sucesso | Total de Erros Cometidos | Tipos de Erros | Tempo Necessário | Grau de Satisfação |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| 1 |  |  |  |  |  |
-| 2 |  |  |  |  |  |
-| 3 |  |  |  |  |  |
-| 4 |  |  |  |  |  |
-| 5 |  |  |  |  |  |
-| 6 |  |  |  |  |  |
+| Realizar Login ou Criar Conta | Sucesso | 0 | - | 20s | Alto |
+| Acesso ao sistema | Sucesso | 0 | 5s | Alto |
+| Upload da Radiografia | Sucesso | 0 |  - | 30s | Alto |
+| Aguardar Processamento | Sucesso | 0 | - | 15s | Alto |
+| Visualizar Resultados | Sucesso Parcial | 1 | Compreensão: Não viu o botão de gerar texto descritivo. | 30s | Médio |
+| Encerrar Sessão | Sucesso Parcial | 1 | Compreensão: Incerteza sobre o que fazia ícone de home. | Médio |
 
 ---
 
-## D) Link do vídeo (Guilherme - Estudante de Biomedicina) Persona: Marcos Boteiro
+## D) Link do vídeo (Guilherme - Estudante de Biomedicina) Persona: Marcos Boteiro - Radiologista
 
 📎 [Vídeo](https://www.youtube.com/watch?v=TIewX1gmKiM)
 
@@ -50,3 +50,10 @@
 
 ## E) Conclusão da Avaliação por Observação do Usuário
 
+ChatGPT said:
+
+O teste mostrou que o sistema funciona bem no geral: as etapas de login ou cadastro, envio da radiografia e espera pelo processamento foram rápidas, diretas e sem confusão. O usuário conseguiu seguir o fluxo sem travar em nenhum ponto importante.
+
+Mesmo assim, apareceram alguns tropeços que chamam atenção. O botão de gerar texto descritivo passou despercebido, o que indica que ele precisa ser mais evidente na interface. Além disso, houve dúvida sobre o ícone de home na hora de encerrar a sessão, mostrando que certos elementos visuais ainda não comunicam claramente sua função.
+
+Apesar desses detalhes, a experiência geral foi boa e o usuário conseguiu completar quase todas as tarefas com facilidade. Com pequenos ajustes de clareza visual e reforço de alguns signos, o sistema pode ficar ainda mais intuitivo e evitar essas confusões pontuais.
