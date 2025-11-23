@@ -28,7 +28,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 4 - Cenário Análise Problema](./Análise-Problema-2)
 - [x] [Entrega 5 - Arquitetura do Sistema](./Arquitetura-do-Sistema-2)
 - [x] [Entrega 6 - Prototipação em Papel](./Prototipacao-em-Papel-2)
-- [x] [Entrega 7 - Necessidades e Requisitos de IHC](./Necessidades-e-Requisitos-2)
+- [x] [Entrega 7 - Necessidades e Requisitos de IHC](./Necessidades-e-Requisitos)
 - [x] [Entrega 8 - Ciclo de Vida de Engenharia da Usabilidade](./Ciclo-de-Vida-de-Engenharia-da-Usabilidade)
 - [x] [Entrega 9 - Modelo Conceitual](./Modelo-Conceitual-2)   
 - [x] [Entrega 10 - MOLIC](./MOLIC-2)  
