@@ -35,9 +35,9 @@
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Realizar Login ou Criar Conta | Sucesso | 0 | - | 30s | Alto |
 | Acesso ao sistema | Sucesso | 0 | - | Alto |
-| Upload da Radiografia | Sucesso | - |  0 | 40s | Alto |
-| Aguardar Processamento | Sucesso | - |  | 0 | 25s | Alto |
-| Visualizar Resultados | Sucesso Parcial | Compreensão: Não percebeu o botão gerar texto descritivo. | | 1 | 20s | Médio |
+| Upload da Radiografia | Sucesso | 0 |  - | 40s | Alto |
+| Aguardar Processamento | Sucesso | 0 | - | 25s | Alto |
+| Visualizar Resultados | Sucesso Parcial | 1 | Compreensão: Não percebeu o botão gerar texto descritivo. | 20s | Médio |
 | Encerrar Sessão |  |  |  |  |
 
 ---
