@@ -41,11 +41,15 @@
 
 ---
 
-## D) Link do vídeo (João - Estudante)
+## D) Link do vídeo (João)
 
-📎 [Vídeo](../blob/main/RelatorioHeuristica.doc)
+📎 [Vídeo]()
 
 ---
 
-## E) Conclusão da Avaliação por Observação do Usuário
+## E) Resposta do Formulário
+
+📎 [Formulário](../blob/main/FormsJoao.pdf)
+
+## F) Conclusão da Avaliação por Observação do Usuário
 
