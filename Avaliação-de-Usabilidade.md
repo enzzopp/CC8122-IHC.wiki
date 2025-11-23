@@ -2,7 +2,7 @@
 
 ## A) Fluxograma da Avaliação de Usabilidade
 
-<img width="531" height="771" alt="passo drawio" src="https://github.com/user-attachments/assets/6bc1065a-a64c-4f14-ba89-bb4f8e4e17a5" />
+<img width="537" height="777" alt="passo drawio (1)" src="https://github.com/user-attachments/assets/9f64e2b2-15ff-4bbe-8f9b-035f31d7acdf" />
 
 ---
 
