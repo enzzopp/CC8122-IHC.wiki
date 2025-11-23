@@ -112,10 +112,10 @@ Assinatura: ___________________________________
 
 | Tarefa | Módulo | Objetivo | Start (Início) | Stop (Fim) | Observações e Erros de Uso |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| **T1** | Cadastro | Criar uma conta para acessar o sistema XAI4MED | Abrir a página e clicar em **“Criar Conta”** | Conta criada e usuário direcionado para a tela inicial |  |
+| **T1** | Cadastro | Criar uma conta para acessar o sistema XAI4MED | Abrir a página**“Criar Conta”** | Conta criada e usuário direcionado para a tela inicial |  |
 | **T2** | Login | Acessar a plataforma com email e senha cadastrados | Abrir a página de login | Entrada liberada e acesso à tela inicial do sistema |  |
 | **T3** | Upload da Radiografia | Enviar uma radiografia para análise | Acessar a tela inicial e clicar em **“Enviar Radiografia”** | Imagem anexada e confirmação do envio |  |
-| **T4** | Processamento | Analisar automaticamente a radiografia enviada | Usuário confirma envio e sistema inicia processamento | Sistema exibe mensagem “Processamento concluído” |  |
+| **T4** | Processamento | Aguardar processamento e observar status | Usuário confirma envio e sistema inicia processamento | Sistema processa imagem e exibe resultados |  |
 | **T5** | Visualização de Resultados | Ver a radiografia original, o mapa de calor e o texto explicativo | Processamento finalizado e tela de resultados carregada | Usuário compreende a classificação e, se quiser, acessa o texto explicativo |  |
-| **T6** | Sair do Sistema | Encerrar sessão e retornar à tela de login | Usuário clica no ícone de sair na tela inicial | Retorno à tela de login |  |
+| **T6** | Sair do Sistema | Encerrar sessão | Usuário clica no ícone de sair na tela inicial | Retorno à tela de login |  |
 
