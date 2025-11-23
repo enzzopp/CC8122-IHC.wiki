@@ -32,7 +32,7 @@ Augusto se vê em um dilema: a solução de IA parece promissora em termos de ef
 10. Quais as consequências caso a IA apresente um erro ou não seja aceita pela equipe médica? (avaliação)
 
 
-# Cenário após Refinamento
+# Cenário Problema após Refinamento
 
 ## Dilema de Aprovação de IA: Confiabilidade vs. Inovação
 
