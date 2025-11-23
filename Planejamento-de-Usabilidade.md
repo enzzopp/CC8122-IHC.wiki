@@ -9,3 +9,96 @@
 | **D – Decidir sobre questões éticas** | Quais cuidados éticos e legais adotar? | • **Privacidade e proteção de dados (LGPD):** assegurar que imagens médicas usadas em testes sejam devidamente anonimizadas; preferir radiografias sintéticas ou desidentificadas; registrar e limitar o armazenamento; processamentos temporários. <br>• **Consentimento informado:** TCLE informado e assinado (explicitar que senhas reais não serão solicitadas nem gravadas). <br>• **Risco e desconforto:** evitar expor participantes a situações que possam gerar constrangimento (não avaliar competência clínica). <br>• **Uso de dados clínicos reais:** obter autorizações institucionais; usar apenas para fins de avaliação com controles rigorosos. <br>• **Transparência com participantes:** explicar objetivo da avaliação, anonimato e uso dos resultados. |
 | **E – Avaliar, interpretar e produzir resultados** | Como analisar e relatar os achados? | Os dados provenientes da avaliação heurística e dos testes com usuários serão organizados e interpretados em conjunto. A análise buscará identificar os principais problemas de usabilidade, navegabilidade e comunicação presentes nas telas de Login, Cadastro e envio da radiografia, além de verificar se os usuários conseguem se apropriar adequadamente do sistema e integrá-lo ao seu fluxo de trabalho. A partir disso, serão consolidadas evidências sobre dificuldades, rupturas, eficiência do uso e clareza dos feedbacks apresentados pelo XAI4MED, orientando recomendações gerais de melhoria da interface e do processo de interação. |
 
+# Lista de Instrumentos
+
+## TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO  
+**Pesquisa:** “Avaliação de Usabilidade do Sistema XAI4MED”
+
+Prezado(a) participante,
+
+Você está sendo convidado(a) a participar de uma pesquisa que investiga a usabilidade e a qualidade da interação no sistema **XAI4MED**, uma plataforma web voltada ao apoio ao diagnóstico de radiografias por meio de explicações visuais e textuais geradas por inteligência artificial. O objetivo da pesquisa é identificar problemas de usabilidade, avaliar a clareza da interface e compreender a experiência dos usuários durante o uso das funcionalidades principais, como cadastro, login, envio de radiografias e interpretação dos resultados fornecidos pelo sistema.
+
+Sua participação é voluntária e você pode desistir a qualquer momento, sem qualquer prejuízo.
+
+---
+
+## 1) Procedimentos
+
+Durante esta pesquisa, você utilizará o sistema XAI4MED em um ambiente controlado de avaliação. A atividade poderá incluir:
+
+1. Execução de tarefas no sistema (ex.: criar conta, realizar login, enviar uma radiografia para análise e visualizar os resultados).
+2. Participação em entrevista e/ou resposta a questionário sobre sua experiência.
+3. Permissão para que seus dados de interação (comentários, dificuldades, tempo nas tarefas, cliques, erros e percepções gerais) sejam analisados exclusivamente para fins acadêmicos.
+
+Nenhuma informação pessoal sensível será utilizada na análise dos resultados. Todos os dados coletados serão anonimizados antes da consolidação e divulgação científica.
+
+---
+
+## 2) Tratamento de possíveis riscos e desconfortos
+
+Serão tomadas todas as medidas necessárias para garantir sua privacidade e anonimato.  
+Este estudo não envolve riscos físicos ou psicológicos significativos.  
+O único possível desconforto é relacionado ao uso do sistema durante o teste (ex.: dificuldade com a interface, dúvidas sobre tarefas ou limitações técnicas), mas você poderá interromper a atividade a qualquer momento.
+
+Os dados coletados serão utilizados **exclusivamente para fins de pesquisa em Interação Humano-Computador** e não terão qualquer vínculo com avaliação de desempenho profissional.
+
+---
+
+## 3) Benefícios e Custos
+
+A pesquisa poderá oferecer os seguintes benefícios:
+
+- Contribuição para melhorias na interface e na experiência de uso do XAI4MED.  
+- Aprendizado sobre princípios de usabilidade e sobre o funcionamento de sistemas de apoio ao diagnóstico baseados em IA.  
+- Contribuição acadêmica para estudos nas áreas de IHC e saúde digital.
+
+Você **não terá custos** nem receberá qualquer pagamento pela participação.
+
+---
+
+## 4) Confidencialidade da Pesquisa
+
+Todas as informações coletadas serão tratadas de forma confidencial.  
+Seu nome, instituição ou qualquer dado que permita identificação **não serão divulgados** em relatórios, publicações ou apresentações, salvo autorização explícita.
+
+Os dados serão utilizados apenas para fins desta pesquisa.
+
+---
+
+## 5) Participação
+
+Sua participação é muito importante, mas totalmente voluntária.  
+Você tem o direito de:
+
+- Não participar;  
+- Interromper sua participação a qualquer momento;  
+- Solicitar esclarecimentos sempre que desejar;  
+- Solicitar a exclusão dos seus dados.
+
+Para qualquer dúvida, você poderá entrar em contato com os responsáveis pela pesquisa:
+
+**Pesquisador:**  
+Nome: *Enzo Pacheco Porfirio*  
+Email: *eporfirio@fei.edu.br*
+
+---
+
+## 6) Declaração de Consentimento
+
+Declaro que li (ou que alguém leu para mim) todas as informações descritas neste Termo de Consentimento Livre e Esclarecido.  
+Fui informado(a) sobre os objetivos, procedimentos, riscos e benefícios da pesquisa, e todas as minhas dúvidas foram esclarecidas.
+
+Confirmo que recebi uma cópia deste termo e que participo da pesquisa por livre e espontânea vontade, podendo desistir a qualquer momento sem qualquer penalidade.
+
+---
+
+**Local e Data:** _______________________________________________
+
+**Participante**  
+Nome: _______________________________________  
+Assinatura: ___________________________________
+
+**Pesquisador(a)**  
+Nome: _______________________________________  
+Assinatura: ___________________________________
+
