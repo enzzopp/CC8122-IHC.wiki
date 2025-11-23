@@ -43,7 +43,7 @@
 
 ## D) Link do vídeo ()
 
-📎 [Vídeo](../blob/main/RelatorioHeuristica.doc)
+📎 [Vídeo](https://www.youtube.com/watch?v=TIewX1gmKiM)
 
 ---
 
