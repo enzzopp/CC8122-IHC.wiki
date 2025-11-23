@@ -108,7 +108,7 @@ Assinatura: ___________________________________
 
 📎 **Instrumento de coleta:** [Questionário Google Forms – XAI4MED](https://forms.gle/rkE6w2w43yUeR2f8A)
 
-### Tabela de Observação
+## Tabela de Observação
 
 | Tarefa | Módulo | Objetivo | Start (Início) | Stop (Fim) | Observações e Erros de Uso |
 | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -119,3 +119,6 @@ Assinatura: ___________________________________
 | **T5** | Visualização de Resultados | Ver a radiografia original, o mapa de calor e o texto explicativo | Processamento finalizado e tela de resultados carregada | Usuário compreende a classificação e, se quiser, acessa o texto explicativo |  |
 | **T6** | Sair do Sistema | Encerrar sessão | Usuário clica no ícone de sair na tela inicial | Retorno à tela de login |  |
 
+## Formulário de Heurística
+
+📎 **Instrumento de avaliação heurística:** [Documento Word](https://forms.gle/rkE6w2w43yUeR2f8A)
