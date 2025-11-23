@@ -41,9 +41,9 @@
 
 ---
 
-## D) Link do vídeo (João) - Protótipo Alta Fidelidade
+## D) Link do vídeo (João) - Protótipo Estático de Alta Fidelidade
 
-📎 [Vídeo]()
+📎 [Vídeo](https://youtu.be/tJRBrVRpH_I)
 
 ---
 
