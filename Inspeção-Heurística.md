@@ -15,7 +15,7 @@
 
 ## Adequação às Boas Práticas de Nielsen
 
-### **Visibilidade do status do sistema**
+### **Prevenção de erros**
 
 O fluxo de upload seguido pela tela “Confirmar envio” funciona como um mecanismo de dupla verificação, reduzindo drasticamente a chance de enviar exames incorretos. O botão de remover a imagem, com ícone de X bem posicionado, destaca claramente o caminho para cancelar ou trocar o arquivo antes de continuar, evitando retrabalho e falhas que poderiam comprometer a análise posterior.
 
