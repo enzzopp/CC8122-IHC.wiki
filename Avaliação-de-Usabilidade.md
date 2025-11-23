@@ -42,15 +42,15 @@
 
 ---
 
-## D) Link do vídeo (João) - Protótipo Estático de Alta Fidelidade
+## D) Link do vídeo (Guilherme) - Protótipo Estático de Alta Fidelidade
 
-📎 [Vídeo](https://youtu.be/tJRBrVRpH_I)
+📎 [Vídeo](https://www.youtube.com/watch?v=TIewX1gmKiM)
 
 ---
 
 ## E) Resposta do Formulário
 
-📎 [Formulário](../blob/main/FormsJoao.pdf)
+📎 [Formulário](../blob/main/FormsGuilherme.pdf)
 
 ## F) Conclusão da Avaliação por Observação do Usuário
 
