@@ -46,6 +46,7 @@
 | política e termos de uso | Aplicação | Texto e normas explicativas sobre o uso do sitema e como os dados são tratados. | Texto | - | Início do texto | PA: Exige rolamento até ultima linha do texto para liberar checkbox de aceite. |
 | aceite dos termos | Convencionais | Confirma a leitura e o aceite dos termos. | Checkbox | - | Desmarcado | PA: impede aceite sem leitura dos termos. |
 | enviar | Aplicação | Faz o envio da imagem ao sistema. | Botão | Ativação de clique condicional (leitura dos termos + aceite). | Inativo | PA + AL: garante aceite dos termos e confirma intenção. |
+| ícone "X" | Convencionais| Faz o descarte da imagem pré-enviada. | ícone/botão | - | - | AL: confirma intenção. |
 
 | **Processar Imagem Enviada (P) – Etapa de processamento da radiografia enviada** |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
