@@ -48,9 +48,12 @@
 
 ---
 
-## E) Conclusão da Avaliação por Observação do Usuário
+## E) Resposta do Formulário
 
-ChatGPT said:
+📎 [Formulário](../blob/main/FormsGui.pdf)
+
+
+## F) Conclusão da Avaliação por Observação do Usuário
 
 O teste mostrou que o sistema funciona bem no geral: as etapas de login ou cadastro, envio da radiografia e espera pelo processamento foram rápidas, diretas e sem confusão. O usuário conseguiu seguir o fluxo sem travar em nenhum ponto importante.
 
