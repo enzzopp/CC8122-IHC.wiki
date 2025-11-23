@@ -34,7 +34,7 @@
 | Tarefa | Grau de Sucesso | Total de Erros Cometidos | Tipos de Erros | Tempo Necessário | Grau de Satisfação |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Realizar Login ou Criar Conta | Sucesso | 0 | - | 30s | Alto |
-| Acesso ao sistema | Sucesso | 0 | - | Alto |
+| Acesso ao sistema | Sucesso | 0 | 5s | Alto |
 | Upload da Radiografia | Sucesso | 0 |  - | 40s | Alto |
 | Aguardar Processamento | Sucesso | 0 | - | 25s | Alto |
 | Visualizar Resultados | Sucesso Parcial | 1 | Compreensão: Não percebeu o botão gerar texto descritivo. | 20s | Médio |
