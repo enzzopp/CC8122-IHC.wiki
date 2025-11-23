@@ -15,4 +15,12 @@
 
 ## Adequação às Boas Práticas de Nielsen
 
+### **Visibilidade do status do sistema**
+
+A tela de processamento do XAI4MED aplica de forma adequada a heurística de Visibilidade do Status do Sistema ao informar claramente ao usuário que a imagem está sendo tratada, combinando um indicador visual de carregamento com a mensagem textual “Finalizando redimensionamento da imagem...”. Esse tipo de feedback, amplamente consolidado em interfaces modernas, reduz incertezas e evita que o usuário interprete o período de espera como falha ou travamento, fornecendo contexto imediato sobre o estágio atual da operação. Ao explicar exatamente o que está acontecendo, a interface transmite transparência, segurança e controle, tornando o fluxo mais fluido e reforçando a confiança no sistema durante o processamento.
+
+<img width="1080" height="720" alt="Acessar (3)" src="/mnt/data/Acessar (3).png" />
+
+
+
 
