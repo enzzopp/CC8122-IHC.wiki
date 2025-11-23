@@ -8,8 +8,6 @@
 
 <img src="https://github.com/user-attachments/assets/b6fa7a69-aef4-4ef3-9e1e-1a56bfb4f2d8" width="100%" />
 
-<img src="https://github.com/user-attachments/assets/369f4b10-018e-4d24-9b7f-5c6563d7eea3" width="100%" />
-
 <img src="https://github.com/user-attachments/assets/28ae905f-f723-49c6-976f-78d4ad7eea19" width="100%" />
 
 <img src="https://github.com/user-attachments/assets/ae4fc3dc-8efd-470b-a87a-ff4498baa166" width="100%" />
