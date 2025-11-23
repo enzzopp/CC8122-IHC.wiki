@@ -64,3 +64,6 @@
 | descrição textual | Aplicação | Permite ao usuário visualizar a descrição explicativa das regiões destacadas (legenda). | Botão | - | - | - |
 | ícone de home | Aplicação | Localizado no canto superior esquerdo da tela de resultados. Representa o retorno à tela inicial do sistema. | Ícone interativo | - | Ativo | - |
 
+# Mapa de Consolidação 🎯
+
+<img width="956" height="498" alt="mapaObje-Page-1 drawio" src="https://github.com/user-attachments/assets/421b1939-6571-4e01-9823-8ceb1ab20421" />
