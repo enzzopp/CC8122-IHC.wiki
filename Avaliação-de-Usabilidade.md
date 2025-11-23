@@ -26,3 +26,28 @@
 | **12. Coleta de Considerações Finais** | O pesquisador realiza uma entrevista breve perguntando sobre dificuldades, pontos positivos, sugestões e percepção geral da experiência. Os dados são coletados de forma qualitativa. |
 | **13. Fim da Pesquisa** | O pesquisador encerra formalmente o estudo, agradece a participação e registra o encerramento da sessão. |
 
+---
+
+## C) Resultado do Teste
+
+| Tarefa | Grau de Sucesso | Total de Erros Cometidos | Tipos de Erros | Tempo Necessário | Grau de Satisfação |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+| 3 |  |  |  |  |  |
+| 4 |  |  |  |  |  |
+| 5 |  |  |  |  |  |
+| 6 |  |  |  |  |  |
+
+---
+
+## D) Link do vídeo (João - Estudante)
+
+
+
+---
+
+## Conclusão da Avaliação por Observação do Usuário
+
+
+
