@@ -6,7 +6,8 @@
 
 # Mapa de Objetivos 🎯
 
-<img width="798" height="458" alt="image" src="https://github.com/user-attachments/assets/7b4b922e-fc62-4565-865c-4228698e9c89" />
+<img width="568" height="333" alt="mapaObje-Page-1 drawio (2)" src="https://github.com/user-attachments/assets/3af15b12-2223-478b-9799-6e3ab56b90e7" />
+
 
 # Cenário de Interação ⭐
 
@@ -65,5 +66,4 @@
 | ícone de home | Aplicação | Localizado no canto superior esquerdo da tela de resultados. Representa o retorno à tela inicial do sistema. | Ícone interativo | - | Ativo | - |
 
 # Mapa de Consolidação 🎯
-
-<img width="956" height="498" alt="mapaObje-Page-1 drawio" src="https://github.com/user-attachments/assets/421b1939-6571-4e01-9823-8ceb1ab20421" />
+<img width="739" height="563" alt="mapaObje-Page-1 drawio (3)" src="https://github.com/user-attachments/assets/c669d656-2e43-4c02-9e9c-e364956ef080" />
