@@ -4,6 +4,7 @@
 
 | tópico > subtópico (diálogo) | falas e signos |
 | :---- | :---- |
+| Ir ao login| U: Já tenho conta. Como faço login? <br><br>D: É só clicar em **“Fazer login”** <br><br>U: Cliquei. <br><br>D: Pronto! Você foi direcionado para a **tela de login**. |
 | Criar Conta | U: Quero criar uma nova conta para acessar o XAI4MED. <br><br>D: Certo! Você está na **tela de criação de conta**. Preencha os campos obrigatórios para continuar. |
 | > Preencher informações pessoais | D: Comece informando seu **nome completo** no primeiro campo. <br><br>U: Ok, acabei de digitar meu nome. <br><br>D: Agora digite o seu **email**. <br><br>U: Certo, email digitado. <br><br>D: Agora crie uma **senha**. Você pode clicar no **ícone de olho** para visualizar a senha enquanto digita. <br><br>U: Ok, senha criada. <br><br>D: Por fim, informe seu **CPF** no último campo. <br><br>U: Preenchi tudo. |
 | > Confirmar criação da conta | D: Muito bem! Agora clique no botão **“Criar Conta”** para finalizar seu cadastro. <br><br>U: Cliquei em “Criar Conta”. <br><br>D: Tudo certo! Sua conta foi criada com sucesso. Você será direcionado automaticamente para a **tela inicial do sistema**.<br><br> U: Ok, estou vendo a página inicial. |
@@ -13,11 +14,11 @@
 
 | tópico > subtópico (diálogo) | falas e signos |
 | :---- | :---- |
+| Ir ao cadastro | U: Não tenho conta ainda. Como faço? <br><br>D: É só clicar em **“Criar cadastro”**. <br><br>U: Cliquei. <br><br>D: Pronto! Você foi direcionado para a **tela de criação de conta**. |
 | Realizar Login | U: Quero acessar o sistema. <br><br>D: Certo! Você está na **tela de login**. |
-| > Preencher credenciais | D: Primeiro, clique no campo **“Digite seu email”** e insira o endereço cadastrado. <br><br>U: Email escrito. <br><br>D: Agora clique no campo **“Digite sua senha”**. Você pode usar o **ícone de olho** para visualizar sua senha. <br><br>U: Senha digitada. |
+| > Preencher credenciais | D: Primeiro, clique no campo **“Digite seu email”** e insira o endereço cadastrado. <br><br>U: Email inserido. <br><br>D: Agora clique no campo **“Digite sua senha”**. Você pode usar o **ícone de olho** para visualizar sua senha. <br><br>U: Senha digitada. |
 | > Acessar sistema | D: Ótimo! Clique no botão **“Acessar”** para entrar na plataforma. <br><br>U: Cliquei no botão. <br><br>D: Validando as informações... |
 | > Erro ou sucesso no login | D: Login realizado com sucesso! Você será direcionado para a página inicial do sistema. <br><br>U: Tudo certo. <br><br><br>**OU (em caso de erro):** <br><br>D: O email ou a senha estão incorretos. <br><br>D: Por favor, revise suas informações ou clique em **“Esqueci minha senha”**, caso necessário. |
-| > Ir ao cadastro | U: Não tenho conta ainda. Como faço? <br><br>D: É só clicar em **“Criar cadastro”**, logo abaixo do botão Acessar. <br><br>U: Cliquei. <br><br>D: Pronto! Você foi direcionado para a **tela de criação de conta**. |
 
 
 # Esquema Conceitual de Signos 👁️  
