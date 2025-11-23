@@ -4,7 +4,7 @@
 
 *_O objetivo Acessar sistema é feito na outra entrega [Acessar Sistema](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
 
-*_O diagrama de consolidação é feito na outra entrega [Acessar Sistema](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
+*_O diagrama de consolidação é feito na outra entrega [Consolidação](https://github.com/enzzopp/CC8122-IHC/wiki/Modelo-Conceitual)_
 
 ---
 
