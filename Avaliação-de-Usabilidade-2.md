@@ -41,7 +41,7 @@
 
 ---
 
-## D) Link do vídeo (João - Estudante)
+## D) Link do vídeo ()
 
 📎 [Vídeo](../blob/main/RelatorioHeuristica.doc)
 
