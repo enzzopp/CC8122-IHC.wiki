@@ -73,4 +73,23 @@ O instrumento utilizado é um **formulário digital** integrado ao site da pesqu
 2. **Análise das metodologias XAI:** avaliação das características de cada abordagem (GradCAM e LIME), considerando aspectos como clareza visual, facilidade de interpretação e utilidade prática.  
 3. **Preferências e percepções gerais:** identificação do método considerado mais compreensível e aplicável na plataforma, além de espaço para comentários e sugestões sobre possíveis aprimoramentos.  
 
+### 4.4) Demonstração real do formulário digital
+
+[Formulário WEB - Clique aqui](https://xai4med-e8c8f2fdaeaf.herokuapp.com/)
+
+<img width="376" height="810" alt="pesquisa_home" src="https://github.com/user-attachments/assets/82719080-daa7-42d1-8987-29484d25cca0" />
+
+<img width="373" height="814" alt="pesquisa1" src="https://github.com/user-attachments/assets/1e2856cd-82e0-47e0-b3fc-2dba8d53d8b7" />
+
+<img width="376" height="817" alt="pesquisa2" src="https://github.com/user-attachments/assets/2016d6ae-095f-4a94-be22-1ba07887a534" />
+
+<img width="717" height="822" alt="p1" src="https://github.com/user-attachments/assets/6105c7c2-4029-49d4-88b9-e49e9043df0f" />
+
+<img width="377" height="812" alt="pesquisa3" src="https://github.com/user-attachments/assets/fc8c96ca-8609-4bf6-949e-8f1bf5b8799f" />
+
+<img width="371" height="735" alt="pesquisa4" src="https://github.com/user-attachments/assets/c65311bb-467d-40a6-867a-89976dc7144a" />
+
+<img width="728" height="823" alt="p2" src="https://github.com/user-attachments/assets/c78d7c16-0454-4b50-afb0-e45b22704d0a" />
+
+<img width="1047" height="629" alt="final" src="https://github.com/user-attachments/assets/e9b4e316-fbd6-452a-a362-7f2f71c882d6" />
 
