@@ -38,7 +38,7 @@ Clique em cada entrega para acessar os detalhes.
 - [x] [Entrega 11 - Protótipo de Tela](./Protótipo-de-Tela-2)
 - [x] [Entrega 12 - Planejamento de Usabilidade ](./Planejamento-de-Usabilidade)
 - [x] [Entrega 13 - Inspeção Heurística](./Inspeção-Heurística-2)
-- [x] [Entrega 14 - Avaliação de Usabilidade](./Avaliação-de-Usabilidade-2)
+- [x] [Entrega 14 - Avaliaçao de Usabilidade](./Avaliaçao-de-Usabilidade-2)
 
 ---
 
