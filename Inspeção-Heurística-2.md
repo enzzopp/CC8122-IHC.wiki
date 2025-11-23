@@ -13,6 +13,15 @@
 | **9** | **Ajudar usuários a reconhecer, diagnosticar e recuperar erros:** Mensagens de erro devem ser expressas em linguagem natural (sem códigos), indicando precisamente o erro e sugerindo uma solução. |  |  |
 | **10** | **Ajuda e documentação:** Mesmo que seja melhor que o sistema possa ser usado sem documentação, pode ser necessário fornecer ajuda e documentação. Devem ser fáceis de encontrar, centradas na tarefa, listar passos concretos e não serem extensas. A ajuda deve estar acessível e online. |  |  |
 
+| Grau de severidade | Tipo          | Descrição                                             |
+|--------------------|---------------|--------------------------------------------------------|
+| 0                  | Sem importância | Não afeta a operação da interface                      |
+| 1                  | Cosmético       | Não há necessidade imediata de solução                 |
+| 2                  | Simples         | Problema de baixa prioridade (pode ser reparado)       |
+| 3                  | Grave           | Problema de alta prioridade (deve ser reparado)        |
+| 4                  | Catastrófico    | Muito grave, deve ser reparado de qualquer forma.      |
+
+
 ## Adequação às Boas Práticas de Nielsen
 
 ### **Visibilidade do status do sistema**
