@@ -121,4 +121,4 @@ Assinatura: ___________________________________
 
 ## Formulário de Heurística
 
-📎 **Instrumento de avaliação heurística:** [Documento Word](https://forms.gle/rkE6w2w43yUeR2f8A)
+📎 **Instrumento de avaliação heurística:** [Documento Word](RelatorioHeuristica.doc)
